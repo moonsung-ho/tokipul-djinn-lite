@@ -78157,5 +78157,120 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791262&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
     "관심사": "중",
     "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-29",
+    "dept": "교육부",
+    "entities": [
+      "디지털새싹"
+    ],
+    "item_id": "korea-kr-156791266",
+    "message_ts": "1795917312.283429",
+    "posted_at_iso": "2026-11-29T01:55:12.689354+00:00",
+    "priority": "중",
+    "reason": "디지털새싹 5년 누적 110만 명 데이터는 청소년 디지털 교육 성과를 보여주는 통계이나 보도자료 자체는 요약 수준이라 추가 취재가 필요하다.",
+    "source": "정책브리핑(교육부)",
+    "title": "데이터로 읽는 우리 교육 제19호 발간",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791266&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-29",
+    "dept": "행정안전부",
+    "entities": [
+      "인천 옹진군",
+      "성진21호",
+      "민성2호"
+    ],
+    "item_id": "korea-kr-156791269",
+    "message_ts": "1795917312.816089",
+    "posted_at_iso": "2026-11-29T01:55:13.193540+00:00",
+    "priority": "중",
+    "reason": "해양 선박 충돌사고는 재난 안전 사안으로 또래 관심사이나 학생 당사자성은 없고 지역·대상이 좁다.",
+    "source": "정책브리핑(행정안전부)",
+    "title": "행정안전부 장관, 인천 옹진군 인근 부선(성진21호)-어선(민성2호) 충돌사고 관련 긴급지시",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791269&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-29",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156791263",
+    "posted_at_iso": "2026-11-29T01:55:13.193579+00:00",
+    "priority": "하",
+    "reason": "육아종합지원센터 우수기관 시상은 영유아 보육기관 대상 행사로 중학생과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "2026년 전국육아종합지원센터 운영 우수기관 시상 및 화합의 장 마련",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791263&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-29",
+    "dept": "국가보훈부",
+    "entities": [
+      "강원대병원",
+      "제주대병원"
+    ],
+    "item_id": "korea-kr-156791267",
+    "posted_at_iso": "2026-11-29T01:55:13.193596+00:00",
+    "priority": "하",
+    "reason": "보훈 대상자 의료기관 지정으로 청소년의 권리·일상이나 또래 관심사와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가보훈부)",
+    "title": "강원대병원 및 제주대병원, 12월 1일부터 준보훈병원 진료 개시",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791267&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-29",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156791265",
+    "posted_at_iso": "2026-11-29T01:55:13.193612+00:00",
+    "priority": "하",
+    "reason": "청년 인턴(실습생) 제도는 대학생·사회초년생 대상으로 중학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791265&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-29",
+    "dept": "교육부",
+    "entities": [
+      "APEC"
+    ],
+    "item_id": "korea-kr-156791264",
+    "posted_at_iso": "2026-11-29T01:55:13.193636+00:00",
+    "priority": "하",
+    "reason": "APEC 고위정책가 교육 논의는 성인 정책결정자 간 회의로 청소년이 직접 등장하지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "아시아·태평양 경제협의체(APEC) 11개국 고위정책가들, 함께 교육의 미래를 논의한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791264&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-29&endDate=2026-11-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
