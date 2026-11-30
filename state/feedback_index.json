@@ -79359,5 +79359,383 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791497&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-30",
+    "dept": "재정경제부",
+    "entities": [
+      "재경위"
+    ],
+    "item_id": "korea-kr-156791569",
+    "message_ts": "1796036605.610499",
+    "posted_at_iso": "2026-11-30T11:03:25.751167+00:00",
+    "priority": "중",
+    "reason": "세제개편은 전국민에 영향을 미치는 정치·경제 현안이나 구체 내용이 없어 각도가 약하다",
+    "source": "정책브리핑(재정경제부)",
+    "title": "2026 세제개편안 재경위 전체회의 통과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791569&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "한국농업기술진흥원"
+    ],
+    "item_id": "korea-kr-156791547",
+    "posted_at_iso": "2026-11-30T11:03:25.751196+00:00",
+    "priority": "하",
+    "reason": "건강기능식품 소재 디렉토리북 발간으로 산업계 대상 자료다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "\"건강기능식품 소재, 한 권에 담았다\" 농촌진흥청-한국농업기술진흥원 디렉토리북 공동 발간",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791547&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "K-라이스벨트"
+    ],
+    "item_id": "korea-kr-156791541",
+    "posted_at_iso": "2026-11-30T11:03:25.751207+00:00",
+    "priority": "하",
+    "reason": "국제 농업협력 성과공유회로 또래와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "2026년 케이(K)-라이스벨트 성과공유회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791541&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "국무조정실",
+    "entities": [
+      "국무조정실"
+    ],
+    "item_id": "korea-kr-156791537",
+    "posted_at_iso": "2026-11-30T11:03:25.751215+00:00",
+    "priority": "하",
+    "reason": "외국인투자기업 규제합리화 간담회로 성인·기업 대상 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 국무조정실장 주재 외국인투자기업 규제합리화 간담회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791537&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "트리티케일"
+    ],
+    "item_id": "korea-kr-156791549",
+    "posted_at_iso": "2026-11-30T11:03:25.751222+00:00",
+    "priority": "하",
+    "reason": "사료작물 파종 전환 안내로 농업 실무 자료다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "가을비로 파종 시기 놓친 사료용 '트리티케일', 봄 파종으로 전환",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791549&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "개인정보보호위원회",
+    "entities": [
+      "개인정보보호위원회"
+    ],
+    "item_id": "korea-kr-156791568",
+    "posted_at_iso": "2026-11-30T11:03:25.751230+00:00",
+    "priority": "하",
+    "reason": "기관 내부 AI 업무개선 자료로 또래와 이어지지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(개인정보보호위원회)",
+    "title": "개인정보위, 직원들이 직접 인공지능으로 업무 개선에 나선다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791568&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "국립축산과학원",
+      "한국전기안전공사"
+    ],
+    "item_id": "korea-kr-156791557",
+    "posted_at_iso": "2026-11-30T11:03:25.751245+00:00",
+    "priority": "하",
+    "reason": "축산농가 재해예방 협력으로 성인 농업인 대상 실무 자료다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "국립축산과학원·한국전기안전공사, 축산농가 재해 예방에 손잡다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791557&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "농촌진흥청"
+    ],
+    "item_id": "korea-kr-156791543",
+    "posted_at_iso": "2026-11-30T11:03:25.751254+00:00",
+    "priority": "하",
+    "reason": "농산물 유통 현장 의견수렴으로 농업 연구개발 실무 자료다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "농산물 유통·소비 현장 목소리, 농업 연구개발에 반영",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791543&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "왕겨"
+    ],
+    "item_id": "korea-kr-156791553",
+    "posted_at_iso": "2026-11-30T11:03:25.751262+00:00",
+    "priority": "하",
+    "reason": "농업 부산물의 식품원료 등재로 전문 산업 자료에 가깝다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "농촌 자원 '왕겨', 발효식품 원료로 등재",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791553&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "농촌진흥청"
+    ],
+    "item_id": "korea-kr-156791555",
+    "posted_at_iso": "2026-11-30T11:03:25.751270+00:00",
+    "priority": "하",
+    "reason": "농업 현장 파종지연 기술지원으로 청소년과 무관한 농업 실무다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "농촌진흥청, 맥류 파종 지연 현장 긴급 점검… \"늦파종 기술지원으로 안정 생산에 총력\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791555&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부"
+    ],
+    "item_id": "korea-kr-156791566",
+    "posted_at_iso": "2026-11-30T11:03:25.751291+00:00",
+    "priority": "하",
+    "reason": "소상공인 대상 피칭대회로 청소년 당사자성·관심사 모두 낮다",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "동네 소상공인이 온라인 스타로… 742대 1 뚫고 '왕중왕' 가린다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791566&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "산림청",
+    "entities": [
+      "산림청"
+    ],
+    "item_id": "korea-kr-156791562",
+    "posted_at_iso": "2026-11-30T11:03:25.751298+00:00",
+    "priority": "하",
+    "reason": "기업 간 해외산림투자 간담회로 성인·기업 대상 행사다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, 기업과 해외산림투자 민관협력 활성화한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791562&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "산림청",
+    "entities": [
+      "통도사"
+    ],
+    "item_id": "korea-kr-156791564",
+    "posted_at_iso": "2026-11-30T11:03:25.751304+00:00",
+    "priority": "하",
+    "reason": "특정 사찰림의 병해충 방제 실무로 또래 관심사로 보기 어렵다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, 통도사 사찰림 소나무재선충병 선제적 대응",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791564&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [],
+    "item_id": "korea-kr-156791539",
+    "posted_at_iso": "2026-11-30T11:03:25.751311+00:00",
+    "priority": "하",
+    "reason": "세포실험 단계의 축산 소재 연구로 전문 과학실무 자료에 가깝다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "소뼈 콜라겐 소재, 세포실험서 근육세포 위축 완화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791539&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "엘니뇨"
+    ],
+    "item_id": "korea-kr-156791551",
+    "posted_at_iso": "2026-11-30T11:03:25.751318+00:00",
+    "priority": "하",
+    "reason": "농업인 대상 과수 동해 대비 안내로 또래와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "엘니뇨로 올겨울 과수 언 피해 우려 커져, 배수·보온 관리 철저",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791551&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "전통시장법"
+    ],
+    "item_id": "korea-kr-156791565",
+    "posted_at_iso": "2026-11-30T11:03:25.751325+00:00",
+    "priority": "하",
+    "reason": "전통시장법 시행령 개정으로 상점가 운영 기준 변경이며 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "지역 여건에 맞게 골목형상점가 지정기준 합리화한다 - 전통시장법 시행령·시행규칙 개정안 입법예고 -",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791565&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "카자흐스탄"
+    ],
+    "item_id": "korea-kr-156791545",
+    "posted_at_iso": "2026-11-30T11:03:25.751332+00:00",
+    "priority": "하",
+    "reason": "국제 낙농 수출 성과공유회로 성인·산업 대상 행사다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "케이(K)-낙농기자재 중앙아시아 수출 기반 넓혀 '한-카자흐스탄 국제 낙농 성과공유회' 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791545&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [
+      "토마토갈색주름과실바이러스"
+    ],
+    "item_id": "korea-kr-156791559",
+    "posted_at_iso": "2026-11-30T11:03:25.751339+00:00",
+    "priority": "하",
+    "reason": "농업인 대상 바이러스 신고 안내로 또래와 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "토마토갈색주름과실바이러스 확산 방지, 농업인 여러분의 적극적인 신고와 협조가 중요합니다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791559&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "산업통상부",
+    "entities": [
+      "인도네시아"
+    ],
+    "item_id": "korea-kr-156791538",
+    "posted_at_iso": "2026-11-30T11:03:25.751346+00:00",
+    "priority": "하",
+    "reason": "국가 간 경제협력위 재개로 성인·기업 대상 외교경제 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "한-인니, 3년 만에 경제협력위 재개 경제협력 2.0 본격 가동",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791538&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "농촌진흥청",
+    "entities": [],
+    "item_id": "korea-kr-156791534",
+    "posted_at_iso": "2026-11-30T11:03:25.751354+00:00",
+    "priority": "하",
+    "reason": "농업 품종의 해외 수출 사례로 성인·산업 대상 자료다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "한국 개발 '가뭄 저항성 콩', 남미 시장 진출 첫걸음",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791534&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
