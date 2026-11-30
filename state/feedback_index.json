@@ -78968,5 +78968,396 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791366&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-30",
+    "dept": "지식재산처",
+    "entities": [
+      "지식재산처"
+    ],
+    "item_id": "korea-kr-156791499",
+    "message_ts": "1796021356.828029",
+    "posted_at_iso": "2026-11-30T06:49:16.978168+00:00",
+    "priority": "상",
+    "reason": "장애학생의 발명 활동을 다루는 행사로 학생 당사자가 직접 등장한다.",
+    "source": "정책브리핑(지식재산처)",
+    "title": "장애학생의 상상이 발명으로, 창의적 도전에 날개를 달다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791499&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "상"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-30",
+    "dept": "국토교통부",
+    "entities": [
+      "서소문고가"
+    ],
+    "item_id": "korea-kr-156791492",
+    "message_ts": "1796021357.016249",
+    "posted_at_iso": "2026-11-30T06:49:17.182427+00:00",
+    "priority": "중",
+    "reason": "서울 도심 붕괴사고의 후속 조치로 안전 사안이지만 조사기간 연장이라는 절차적 내용이라 간접적이다.",
+    "source": "정책브리핑(국토교통부)",
+    "title": "[참고] 서소문고가 철거공사 붕괴사고 조사기간, 내년 1월 30일까지 연장",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791492&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-30",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "방송미디어통신위원회",
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156791482",
+    "message_ts": "1796021357.223769",
+    "posted_at_iso": "2026-11-30T06:49:17.384146+00:00",
+    "priority": "중",
+    "reason": "온라인 혐오표현·허위조작정보는 또래가 일상에서 접하는 문제이자 표현의 자유와도 맞닿아 있다.",
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "방미통위·경찰청 합동, \"혐오표현·허위조작정보 예방 캠페인\" 전개, 온라인상 무분별한 혐오표현·허위조작정보 유포행위에 대한 인식 개선",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791482&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-30",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부",
+      "도약ON"
+    ],
+    "item_id": "korea-kr-156791489",
+    "message_ts": "1796021357.424879",
+    "posted_at_iso": "2026-11-30T06:49:17.578430+00:00",
+    "priority": "중",
+    "reason": "학습지원사업이 청소년 대상일 가능성이 있어 당사자성이 간접적으로 존재하나 대상과 내용 확인이 더 필요하다.",
+    "source": "정책브리핑(보건복지부)",
+    "title": "꿈을 향한 도전, 「도약ON 학습지원사업」으로 함께합니다!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791489&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-30",
+    "dept": "통일부",
+    "entities": [
+      "통일부"
+    ],
+    "item_id": "korea-kr-156791478",
+    "message_ts": "1796021357.615369",
+    "posted_at_iso": "2026-11-30T06:49:17.768454+00:00",
+    "priority": "중",
+    "reason": "남북관계·통일 정책은 사회 현안으로 관심사 측면이 있으나 전문가 대상 국제회의라 간접적이다.",
+    "source": "정책브리핑(통일부)",
+    "title": "하반기 「평화공존 정책과 남북인권협력 국제회의」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791478&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156791490",
+    "posted_at_iso": "2026-11-30T06:49:17.768484+00:00",
+    "priority": "하",
+    "reason": "청년 장애인 대상 정책포럼으로 중학생 당사자가 아니다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "\"청년 장애인에게 필요한 변화, 직접 제안한다\" 제3차 청년 장애인정책 포럼 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791490&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "새만금개발청",
+    "entities": [
+      "새만금개발청"
+    ],
+    "item_id": "korea-kr-156791495",
+    "posted_at_iso": "2026-11-30T06:49:17.768496+00:00",
+    "priority": "하",
+    "reason": "기관장 동정 자료로 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(새만금개발청)",
+    "title": "(동정자료) 문성요 청장 현대차-전북대병원 업무협약식 참석",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791495&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부",
+      "인천국제공항공사"
+    ],
+    "item_id": "korea-kr-156791475",
+    "posted_at_iso": "2026-11-30T06:49:17.768505+00:00",
+    "priority": "하",
+    "reason": "장관 동정 자료로 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "[장관동정] 홍지선 장관, 인천국제공항공사 신임 사장에 임명장 전수",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791475&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "통일부",
+    "entities": [
+      "통일부"
+    ],
+    "item_id": "korea-kr-156791477",
+    "posted_at_iso": "2026-11-30T06:49:17.768513+00:00",
+    "priority": "하",
+    "reason": "결핵 보건협력 국제 세미나로 전문가 대상 행사다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(통일부)",
+    "title": "「한반도 결핵 대응 및 보건협력을 위한 국제 세미나」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791477&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "인사혁신처",
+    "entities": [
+      "인사혁신처"
+    ],
+    "item_id": "korea-kr-156791487",
+    "posted_at_iso": "2026-11-30T06:49:17.768521+00:00",
+    "priority": "하",
+    "reason": "공무원 교육 우수사례 공유로 내부 행정 행사다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(인사혁신처)",
+    "title": "공무원 전문성 높이는 인재개발 우수사례 공유",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791487&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처",
+      "우즈베키스탄"
+    ],
+    "item_id": "korea-kr-156791485",
+    "posted_at_iso": "2026-11-30T06:49:17.768543+00:00",
+    "priority": "하",
+    "reason": "의료제품 수출 규제외교 사안으로 산업·통상 실무에 가깝다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "규제외교가 만든 변화… K-의료제품, 우즈베키스탄 진출 빨라진다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791485&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "고용노동부",
+    "entities": [
+      "근로복지공단"
+    ],
+    "item_id": "korea-kr-156791461",
+    "posted_at_iso": "2026-11-30T06:49:17.768550+00:00",
+    "priority": "하",
+    "reason": "공단의 경영대상 수상 소식으로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "근로복지공단, 2026 대한민국 내부통제경영대상 '내부통제혁신상' 수상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791461&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "새만금개발청",
+    "entities": [
+      "새만금개발청"
+    ],
+    "item_id": "korea-kr-156791493",
+    "posted_at_iso": "2026-11-30T06:49:17.768557+00:00",
+    "priority": "하",
+    "reason": "건설업 불법하도급 예방 교육으로 성인 산업 현장 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(새만금개발청)",
+    "title": "새만금청 사례로 배우고 현장에서 익히는 불법하도급 예방",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791493&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "지식재산처",
+    "entities": [
+      "지식재산처"
+    ],
+    "item_id": "korea-kr-156791498",
+    "posted_at_iso": "2026-11-30T06:49:17.768564+00:00",
+    "priority": "하",
+    "reason": "여성 발명가 대상 시상식으로 청소년이 직접 대상이 아니다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(지식재산처)",
+    "title": "생활 속 불편을 여성의 발명으로 해결한다! 「2026 생활발명코리아 시상식」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791498&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156791486",
+    "posted_at_iso": "2026-11-30T06:49:17.768571+00:00",
+    "priority": "하",
+    "reason": "외교 전략 특강 행사로 또래와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "신기술 경쟁 시대,  모두의 성장을 위한 외교의 역할",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791486&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156791484",
+    "posted_at_iso": "2026-11-30T06:49:17.768578+00:00",
+    "priority": "하",
+    "reason": "음주운전 단속은 일반 성인 교통법규 사안으로 또래와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "연말연시 음주운전 특별단속 기간 운영",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791484&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156791488",
+    "posted_at_iso": "2026-11-30T06:49:17.768585+00:00",
+    "priority": "하",
+    "reason": "청년 취업 지원 협력망 확대로 대상이 취업준비생·성인이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "정부와 기업, 청년 취업  지원을 위한 협력망 확대한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791488&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "지식재산처",
+    "entities": [
+      "지식재산처",
+      "세계지식재산기구"
+    ],
+    "item_id": "korea-kr-156791500",
+    "posted_at_iso": "2026-11-30T06:49:17.768592+00:00",
+    "priority": "하",
+    "reason": "지식재산 자료표준의 국제 채택은 전문 행정 성과로 또래의 일상이나 관심사와 거리가 멀다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(지식재산처)",
+    "title": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791500&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "지식재산처",
+    "entities": [
+      "지식재산처"
+    ],
+    "item_id": "korea-kr-156791501",
+    "posted_at_iso": "2026-11-30T06:49:17.768599+00:00",
+    "priority": "하",
+    "reason": "공무원 인사제도 개편으로 성인 행정 내부 사안이라 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(지식재산처)",
+    "title": "출신보다 실력, 연차보다 성과, 능력 중심 인사혁신 실천",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791501&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "통영",
+      "욕지도"
+    ],
+    "item_id": "korea-kr-156791497",
+    "posted_at_iso": "2026-11-30T06:49:17.768606+00:00",
+    "priority": "하",
+    "reason": "지방 댐 공사 재개로 주민 갈등 사안이며 또래와 이어지는 각도가 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "통영 욕지도 지하수저류댐 공사 재개… 주민과 지속 대화로 다시 물꼬",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791497&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
