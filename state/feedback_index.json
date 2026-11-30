@@ -78583,5 +78583,390 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791324&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-30",
+    "dept": "질병관리청",
+    "entities": [
+      "질병관리청"
+    ],
+    "item_id": "korea-kr-156791391",
+    "message_ts": "1796000969.201069",
+    "posted_at_iso": "2026-11-30T01:09:29.638042+00:00",
+    "priority": "중",
+    "reason": "국가건강조사는 전국민 건강 통계로 또래 건강 실태를 가늠할 자료가 될 수 있으나 본문이 없어 세부 내용 확인이 필요하다",
+    "source": "정책브리핑(질병관리청)",
+    "title": "[11.30.행사시작(10시)이후] 「2026년 국가건강조사 결과발표회」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791391&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-11-30",
+    "dept": "국가유산청",
+    "entities": [
+      "국가유산청",
+      "경주 금척리 고분군"
+    ],
+    "item_id": "korea-kr-156791380",
+    "message_ts": "1796000969.753059",
+    "posted_at_iso": "2026-11-30T01:09:30.117920+00:00",
+    "priority": "중",
+    "reason": "신라 고분 발굴 성과와 현장공개 일정이 있어 또래의 역사적 관심사가 될 수 있다",
+    "source": "정책브리핑(국가유산청)",
+    "title": "미확인됐던 경주 금척리 고분군 '53호분' 규모와 형태 밝혀졌다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791380&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "국가보훈부",
+    "entities": [
+      "국가보훈부"
+    ],
+    "item_id": "korea-kr-156791390",
+    "posted_at_iso": "2026-11-30T01:09:30.117950+00:00",
+    "priority": "하",
+    "reason": "매달 반복되는 인물 선정 홍보자료로 또래와 이어지는 각도가 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가보훈부)",
+    "title": "2026년 12월 이달의 6.25전쟁영웅 선정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791390&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "국가보훈부",
+    "entities": [
+      "국가보훈부"
+    ],
+    "item_id": "korea-kr-156791389",
+    "posted_at_iso": "2026-11-30T01:09:30.117960+00:00",
+    "priority": "하",
+    "reason": "정기 인물 선정 홍보자료로 알맹이가 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가보훈부)",
+    "title": "2026년 12월의 독립운동가",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791389&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "조달청",
+    "entities": [
+      "조달청"
+    ],
+    "item_id": "korea-kr-156791373",
+    "posted_at_iso": "2026-11-30T01:09:30.117968+00:00",
+    "priority": "하",
+    "reason": "조달청의 해외 수출·디지털 협력 영문 보도자료로 행정 실무 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(조달청)",
+    "title": "PPS Expands Global Cooperation and Paves the Way for Exports Through Digital Procurement Innovation",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791373&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156791396",
+    "posted_at_iso": "2026-11-30T01:09:30.117983+00:00",
+    "priority": "하",
+    "reason": "화장품 광고 규제는 일반 소비자·업계 대상이라 청소년 당사자성도 관심사도 뚜렷하지 않다",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "[보도참고] 식약처, 화장품 표시·광고 금지표현 명확화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791396&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청",
+      "경찰대학"
+    ],
+    "item_id": "korea-kr-156791360",
+    "posted_at_iso": "2026-11-30T01:09:30.117991+00:00",
+    "priority": "하",
+    "reason": "경찰대학 장학회는 대학생 대상 내부 행사로 중학생과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "경찰대학 청람장학회, 꿈과 희망 나눔",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791360&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "공정거래위원회",
+    "entities": [
+      "공정거래위원회"
+    ],
+    "item_id": "korea-kr-156791388",
+    "posted_at_iso": "2026-11-30T01:09:30.118000+00:00",
+    "priority": "하",
+    "reason": "기업결합 신고요령은 기업·성인 대상 규제로 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(공정거래위원회)",
+    "title": "기업결합의 신고요령 고시 개정 및 시행",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791388&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "산림청",
+    "entities": [
+      "산림청"
+    ],
+    "item_id": "korea-kr-156791395",
+    "posted_at_iso": "2026-11-30T01:09:30.118006+00:00",
+    "priority": "하",
+    "reason": "정례적 산불예방 국민협조 캠페인으로 구체적 사건이나 제도 변화가 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, \"산불 예방을 위한 국민 협조 당부\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791395&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "산림청",
+    "entities": [
+      "산림청",
+      "공주시"
+    ],
+    "item_id": "korea-kr-156791383",
+    "posted_at_iso": "2026-11-30T01:09:30.118012+00:00",
+    "priority": "하",
+    "reason": "지역 농가 대상 산불예방 홍보성 행사로 또래와 이어지지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, \"영농부산물 파쇄로 산불조심 함께해요\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791383&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "산림청",
+    "entities": [
+      "산림청"
+    ],
+    "item_id": "korea-kr-156791369",
+    "posted_at_iso": "2026-11-30T01:09:30.118018+00:00",
+    "priority": "하",
+    "reason": "재선충병 방제 국제 전파는 전문 산림 분야로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, 세계 주요국가에 한국의 재선충병 방제 선보여",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791369&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "국가유산청",
+    "entities": [
+      "국가유산청"
+    ],
+    "item_id": "korea-kr-156791376",
+    "posted_at_iso": "2026-11-30T01:09:30.118023+00:00",
+    "priority": "하",
+    "reason": "국가유산 제도 정비 연간 성과로 성인 행정 영역이며 청소년 접점이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가유산청)",
+    "title": "올 한 해 '국가정상화' 통해 불합리한 국가유산 제도 개선·정비",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791376&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청"
+    ],
+    "item_id": "korea-kr-156791367",
+    "posted_at_iso": "2026-11-30T01:09:30.118029+00:00",
+    "priority": "하",
+    "reason": "군 장비 인도식으로 또래의 일상이나 관심사와 거리가 멀다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "잠수함용 예인정-Ⅱ 선도함 해군 인도",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791367&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "조달청",
+    "entities": [
+      "조달청"
+    ],
+    "item_id": "korea-kr-156791363",
+    "posted_at_iso": "2026-11-30T01:09:30.118034+00:00",
+    "priority": "하",
+    "reason": "건설현장 동절기 점검은 성인 노동자 대상 안전관리로 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(조달청)",
+    "title": "조달청, 동절기 건설현장 안전과 품질 사전 점검",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791363&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "조달청",
+    "entities": [
+      "조달청"
+    ],
+    "item_id": "korea-kr-156791362",
+    "posted_at_iso": "2026-11-30T01:09:30.118040+00:00",
+    "priority": "하",
+    "reason": "조달 행정의 디지털 혁신·수출 성과로 행정 실무 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(조달청)",
+    "title": "조달청, 디지털 조달혁신으로 글로벌 협력 넓히고 수출길 연다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791362&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "산림청",
+    "entities": [
+      "산림청"
+    ],
+    "item_id": "korea-kr-156791393",
+    "posted_at_iso": "2026-11-30T01:09:30.118046+00:00",
+    "priority": "하",
+    "reason": "기관 내부 업무혁신 수상 소식으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "직원의 아이디어가 국민 불편 해소로··· 산림청 AI 혁신 가속화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791393&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "국가유산청",
+    "entities": [
+      "국가유산청"
+    ],
+    "item_id": "korea-kr-156791364",
+    "posted_at_iso": "2026-11-30T01:09:30.118051+00:00",
+    "priority": "하",
+    "reason": "제목만으로 내용을 특정하기 어렵고 본문이 없어 또래 연결고리를 확인할 수 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가유산청)",
+    "title": "천 년 전 서라벌을 오늘의 기술로 다시 걷다!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791364&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "국가유산청",
+    "entities": [
+      "국가유산청"
+    ],
+    "item_id": "korea-kr-156791378",
+    "posted_at_iso": "2026-11-30T01:09:30.118058+00:00",
+    "priority": "하",
+    "reason": "청년 콘텐츠 제작 사업으로 대상이 성인 청년이고 중학생과는 거리가 있다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가유산청)",
+    "title": "청년이 발굴한 어르신의 기억, K-콘텐츠가 되다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791378&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156791361",
+    "posted_at_iso": "2026-11-30T01:09:30.118065+00:00",
+    "priority": "하",
+    "reason": "국제 수사공조 전문 사안으로 또래와 이어지지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "출범 1주년 맞은 '한-캄 코리아전담반',  국제공조 수사의 새로운 모델 제시",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791361&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-11-30",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청"
+    ],
+    "item_id": "korea-kr-156791366",
+    "posted_at_iso": "2026-11-30T01:09:30.118071+00:00",
+    "priority": "하",
+    "reason": "무기체계 개발 계약 소식으로 청소년 접점이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "탄도수정신관 개발 착수... 장거리 포탄 정확도 높인다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791366&pageIndex=1&repCodeType=&repCode=&startDate=2025-11-30&endDate=2026-11-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
