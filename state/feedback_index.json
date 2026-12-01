@@ -80166,5 +80166,478 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791613&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-01",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청",
+      "HSI",
+      "체이널리시스"
+    ],
+    "item_id": "korea-kr-156791798",
+    "message_ts": "1796136837.607739",
+    "posted_at_iso": "2026-12-01T14:53:58.003634+00:00",
+    "priority": "상",
+    "reason": "아동성착취물 범죄는 청소년 안전·인권과 직결되는 당사자 사안이다",
+    "source": "정책브리핑(경찰청)",
+    "title": "국경 없는 아동성착취물 범죄,  국제공조로 정조준, 경찰청·미(美) HSI·체이널리시스 공동대응 프로젝트 가동",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791798&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "상",
+    "당사자성": "상"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-01",
+    "dept": "교육부",
+    "entities": [
+      "대학수학능력시험"
+    ],
+    "item_id": "korea-kr-156791792",
+    "message_ts": "1796136838.138479",
+    "posted_at_iso": "2026-12-01T14:53:58.514370+00:00",
+    "priority": "상",
+    "reason": "수능 이의신청 심사 결과는 올해 수능 응시생의 성적·대입에 직접 영향을 미치는 사안이다",
+    "source": "정책브리핑(교육부)",
+    "title": "2027학년도 대학수학능력시험 이의신청 심사 결과 발표",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791792&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "상"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-01",
+    "dept": "",
+    "entities": [
+      "학교급전환기 교육과정"
+    ],
+    "item_id": "sen-press-192688",
+    "message_ts": "1796136838.643159",
+    "posted_at_iso": "2026-12-01T14:53:59.030319+00:00",
+    "priority": "상",
+    "reason": "고3 학생들의 수능 이후 학사·교육과정 운영이 실제로 바뀌는 정책으로 학생의 일상에 직결된다",
+    "source": "서울시교육청 보도자료",
+    "title": "서울시교육청, 고3 수능 이후 교육공백 해소를 위한 학교급전환기 교육과정 운영 내실화 추진",
+    "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192688&step1=3&step2=1",
+    "관심사": "중",
+    "당사자성": "상"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-01",
+    "dept": "교육재정과",
+    "entities": [
+      "전국연합학력평가"
+    ],
+    "item_id": "sen-notice-20261201172431726",
+    "message_ts": "1796136839.171729",
+    "posted_at_iso": "2026-12-01T14:53:59.541800+00:00",
+    "priority": "중",
+    "reason": "전국연합학력평가는 학생이 치르는 시험이지만 이 공고는 인쇄·배송 업체 등록 절차일 뿐 알맹이가 없다",
+    "source": "서울시교육청 공지사항",
+    "title": "2027학년도 전국연합학력평가 OMR 답안지 등 인쇄·배송 지명경쟁입찰 참가 자격업체 등록 공고",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261201172431726",
+    "관심사": "하",
+    "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-01",
+    "dept": "국무조정실",
+    "entities": [
+      "한성숙",
+      "교육감 간담회"
+    ],
+    "item_id": "korea-kr-156791847",
+    "message_ts": "1796136839.673099",
+    "posted_at_iso": "2026-12-01T14:54:00.055278+00:00",
+    "priority": "중",
+    "reason": "교육감 간담회라는 제목만으로는 구체 정책 내용이 드러나지 않아 배경 취재가 더 필요하다",
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 한성숙 국무총리 주재 교육감 간담회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791847&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-01",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156791797",
+    "message_ts": "1796136840.215429",
+    "posted_at_iso": "2026-12-01T14:54:00.585153+00:00",
+    "priority": "중",
+    "reason": "마약범죄 대응은 청소년 노출 위험과 관련된 사회 안전 이슈이나 이 보도는 수사기관 내부 회의 개최에 그친다",
+    "source": "정책브리핑(경찰청)",
+    "title": "경찰, 범정부 마약범죄 전면전 최전방 선봉으로 총력 대응 선언",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791797&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-01",
+    "dept": "행정안전부",
+    "entities": [],
+    "item_id": "korea-kr-156791794",
+    "message_ts": "1796136840.721549",
+    "posted_at_iso": "2026-12-01T14:54:01.094442+00:00",
+    "priority": "중",
+    "reason": "한파기 노숙인 보호대책은 사회 안전망 점검이지만 대상이 성인 노숙인이다",
+    "source": "정책브리핑(행정안전부)",
+    "title": "일시보호소부터 거리 현장까지, 한파 대비 노숙인 보호대책 점검",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791794&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156791796",
+    "posted_at_iso": "2026-12-01T14:54:01.094459+00:00",
+    "priority": "하",
+    "reason": "지방민생외교 강연 행사는 성인 대상 균형발전 정책이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "'모두가 잘사는 균형성장', 지방민생외교에서 답을 찾다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791796&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "외교부",
+    "entities": [
+      "외교부",
+      "재외공관장회의"
+    ],
+    "item_id": "korea-kr-156791845",
+    "posted_at_iso": "2026-12-01T14:54:01.094471+00:00",
+    "priority": "하",
+    "reason": "핵심광물 공급망 전략회의는 산업·통상 실무 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "2026년도 재외공관장회의  '핵심광물 공급망' 전략회의 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791845&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "외교부",
+    "entities": [
+      "외교부",
+      "재외공관장회의"
+    ],
+    "item_id": "korea-kr-156791846",
+    "posted_at_iso": "2026-12-01T14:54:01.094500+00:00",
+    "priority": "하",
+    "reason": "원자력·방산 외교 전략회의로 청소년과 직접 연결되지 않는 성인 정책이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "2026년도 재외공관장회의  ｢원자력 및 방산 분야 중점의제 전략회의｣ 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791846&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "외교부",
+    "entities": [
+      "외교부",
+      "SOFA"
+    ],
+    "item_id": "korea-kr-156791801",
+    "posted_at_iso": "2026-12-01T14:54:01.094508+00:00",
+    "priority": "하",
+    "reason": "한미 SOFA 민군관계 분과위원회는 안보 행정 실무로 또래와 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "2026년도 한미 주한미군지위협정(SOFA) 민군관계 분과위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791801&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "법제처",
+    "entities": [
+      "법제처",
+      "K-City"
+    ],
+    "item_id": "korea-kr-156791784",
+    "posted_at_iso": "2026-12-01T14:54:01.094515+00:00",
+    "priority": "하",
+    "reason": "자율주행차 기술 현장 의견 청취는 산업·규제 실무 사안으로 성과 발표가 아니다",
+    "slack_skipped": true,
+    "source": "정책브리핑(법제처)",
+    "title": "K-City 찾은 법제처,  자율주행자동차 기술 개발 현장 의견 청취",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791784&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "",
+    "entities": [
+      "서울 영유아 체험 지도"
+    ],
+    "item_id": "sen-press-192711",
+    "posted_at_iso": "2026-12-01T14:54:01.094522+00:00",
+    "priority": "하",
+    "reason": "영유아·보호자 대상 체험 지도로 중고생과 직접 관련 없다",
+    "slack_skipped": true,
+    "source": "서울시교육청 보도자료",
+    "title": "“지도 한 장으로 떠나는 우리 아이 체험 나들이” 서울시교육청,「서울 영유아 체험 지도」 제작·배포",
+    "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192711&step1=3&step2=1",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "산림청",
+    "entities": [
+      "산림청",
+      "국립수목원"
+    ],
+    "item_id": "korea-kr-156791791",
+    "posted_at_iso": "2026-12-01T14:54:01.094528+00:00",
+    "priority": "하",
+    "reason": "국립수목원의 기관 표창 수상은 내부 성과로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "국립수목원, 2017년 책임운영기관 지정 이후 첫 국무총리 표창",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791791&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "국방부",
+    "entities": [
+      "국방부",
+      "영평훈련장"
+    ],
+    "item_id": "korea-kr-156791795",
+    "posted_at_iso": "2026-12-01T14:54:01.094535+00:00",
+    "priority": "하",
+    "reason": "군사훈련장 갈등관리협의회는 지역 주민-국방부 간 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "국방부, 2026년 「영평훈련장 갈등관리협의회」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791795&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156791806",
+    "posted_at_iso": "2026-12-01T14:54:01.094541+00:00",
+    "priority": "하",
+    "reason": "민간재해예방기관 대상 시상 행사로 성인 산업안전 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "민간재해예방기관 「안전혁신 어워즈」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791806&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "산림청",
+    "entities": [
+      "산림청",
+      "박은식"
+    ],
+    "item_id": "korea-kr-156791781",
+    "posted_at_iso": "2026-12-01T14:54:01.094549+00:00",
+    "priority": "하",
+    "reason": "국산목재 수급 안정 협의회는 산업계 실무 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, 국산목재 수급 안정 기반 강화…산업계와 협력방안 모색",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791781&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "산림청",
+    "entities": [
+      "산림청"
+    ],
+    "item_id": "korea-kr-156791783",
+    "posted_at_iso": "2026-12-01T14:54:01.094556+00:00",
+    "priority": "하",
+    "reason": "청년임업인 대상 국유림 사업 공모로 성인 대상 산업정책이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, 청년임업인 대상 국유림 공동산림사업 공모 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791783&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "새만금개발청",
+    "entities": [
+      "새만금개발청",
+      "전북특별자치도"
+    ],
+    "item_id": "korea-kr-156791804",
+    "posted_at_iso": "2026-12-01T14:54:01.094573+00:00",
+    "priority": "하",
+    "reason": "산업단지 조성 청사진은 지역 산업정책으로 또래와 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(새만금개발청)",
+    "title": "새만금개발청·전북특별자치도 RE100산단 조성 청사진 제시",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791804&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "",
+    "entities": [
+      "산업안전보건위원회"
+    ],
+    "item_id": "sen-notice-20261201104350988",
+    "posted_at_iso": "2026-12-01T14:54:01.094579+00:00",
+    "priority": "하",
+    "reason": "교육청 내부 근로자대표 선출로 학생과 무관한 행정 절차",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "서울특별시교육청 산업안전보건위원회 근로자대표 선출 공고",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261201104350988",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156791807",
+    "posted_at_iso": "2026-12-01T14:54:01.094587+00:00",
+    "priority": "하",
+    "reason": "재외국민 보호 체계 강화는 성인 외교 행정 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "재외국민 보호망을 더욱 촘촘하게!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791807&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부",
+      "국민연금기금운용위원회"
+    ],
+    "item_id": "korea-kr-156791799",
+    "posted_at_iso": "2026-12-01T14:54:01.094594+00:00",
+    "priority": "하",
+    "reason": "국민연금기금운용위원회는 성인 대상 연금 정책으로 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "제8차 국민연금기금운용위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791799&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "해양경찰청",
+    "entities": [
+      "해양경찰청"
+    ],
+    "item_id": "korea-kr-156791800",
+    "posted_at_iso": "2026-12-01T14:54:01.094600+00:00",
+    "priority": "하",
+    "reason": "해경의 국제공인시험기관 인정은 기관 실무 성과로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "해경청, 지문감정 분야 한국인정기구(KOLAS) 국제공인시험기관 인정 획득",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791800&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-01",
+    "dept": "해양수산부",
+    "entities": [
+      "해양수산부"
+    ],
+    "item_id": "korea-kr-156791789",
+    "posted_at_iso": "2026-12-01T14:54:01.094605+00:00",
+    "priority": "하",
+    "reason": "해양생태과장 개방형 직위 공모는 인사 행정으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양수산부)",
+    "title": "해양수산부, 해양생태과장 개방형 직위 공모",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791789&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-01&endDate=2026-12-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
