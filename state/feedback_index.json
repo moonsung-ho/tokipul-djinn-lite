@@ -81446,5 +81446,222 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792234&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-04",
+    "dept": "교육부",
+    "entities": [
+      "국립특수교육원",
+      "네이버 커넥트재단"
+    ],
+    "item_id": "korea-kr-156792289",
+    "message_ts": "1796343152.617209",
+    "posted_at_iso": "2026-12-04T00:12:32.985138+00:00",
+    "priority": "중",
+    "reason": "특수교육 대상 학생을 위한 AI 활용 발표회로 교육 현장과 관련은 있으나 세미나 개최 소식이라 간접적이다",
+    "source": "정책브리핑(교육부)",
+    "title": "국립특수교육원-네이버 커넥트재단, '모두를 위한 인공지능' 특수교육 발표회(세미나) 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792289&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-04",
+    "dept": "질병관리청",
+    "entities": [
+      "질병관리청",
+      "노로바이러스"
+    ],
+    "item_id": "korea-kr-156792296",
+    "message_ts": "1796343153.068929",
+    "posted_at_iso": "2026-12-04T00:12:33.377939+00:00",
+    "priority": "중",
+    "reason": "영유아 시설 중심 경보이지만 겨울철 집단시설 감염병 주의는 학교 급식·단체생활과도 맞닿아 또래가 알아둘 건강 정보다",
+    "source": "정책브리핑(질병관리청)",
+    "title": "노로바이러스, 음식뿐 아니라 사람 간에도 전파 영유아 시설은 집단감염 위험 높아 주의 당부(12.4.금)",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792296&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-04",
+    "dept": "소방청",
+    "entities": [
+      "소방청",
+      "급성심장정지조사"
+    ],
+    "item_id": "korea-kr-156792290",
+    "message_ts": "1796343153.481899",
+    "posted_at_iso": "2026-12-04T00:12:33.768768+00:00",
+    "priority": "중",
+    "reason": "전국 단위 급성심장정지 통계는 사회 안전의 단면을 보여주는 자료이나 학교와의 직접 연결 고리가 본문에 없다",
+    "source": "정책브리핑(소방청)",
+    "title": "「2025년 급성심장정지조사 통계」 발표",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792290&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-04",
+    "dept": "감사관",
+    "entities": [
+      "청렴시민감사관"
+    ],
+    "item_id": "sen-notice-20261204081340556",
+    "posted_at_iso": "2026-12-04T00:12:33.768796+00:00",
+    "priority": "하",
+    "reason": "비상근 시민감사관(성인) 모집 절차 공고로 청소년의 권리나 관심사와 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "2027년도 비상근 청렴시민감사관 모집 공고",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261204081340556",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-04",
+    "dept": "법무부",
+    "entities": [
+      "법무부",
+      "국방부"
+    ],
+    "item_id": "korea-kr-156792294",
+    "posted_at_iso": "2026-12-04T00:12:33.768814+00:00",
+    "priority": "하",
+    "reason": "보호관찰 대상 성인의 병적정보 조회 체계로 청소년의 일상이나 관심사와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(법무부)",
+    "title": "법무부-국방부, 보호관찰 대상자  병적정보 조회 체계 구축",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792294&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-04",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처",
+      "비만치료제"
+    ],
+    "item_id": "korea-kr-156792295",
+    "posted_at_iso": "2026-12-04T00:12:33.768824+00:00",
+    "priority": "하",
+    "reason": "성인 대상 불법 의약품 유통 단속으로 청소년과 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "식약처  비만치료제 불법유통에 대해 온라인부터 현장까지 끝까지 추적한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792295&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-04",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156792291",
+    "posted_at_iso": "2026-12-04T00:12:33.768833+00:00",
+    "priority": "하",
+    "reason": "외교관 인사 발령으로 청소년의 권리나 관심사와 무관한 인사 동정 자료다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "외교부 공관장 인사",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792291&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-04",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부"
+    ],
+    "item_id": "korea-kr-156792288",
+    "posted_at_iso": "2026-12-04T00:12:33.768841+00:00",
+    "priority": "하",
+    "reason": "화학물질 취급시설 기준 해설서로 산업 현장 대상이며 학생과 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "유해성에 맞게 개정된 취급시설 기준… 해설서로 이해부터 현장 적용까지 더 쉽게",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792288&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-04",
+    "dept": "문화체육관광부",
+    "entities": [
+      "문화체육관광부"
+    ],
+    "item_id": "korea-kr-156792292",
+    "posted_at_iso": "2026-12-04T00:12:33.768849+00:00",
+    "priority": "하",
+    "reason": "성인 장애인스포츠 등급분류 제도 개편으로 학생 당사자성이나 또래 관심사와 거리가 멀다",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "장애인스포츠의 공정한 경쟁 기반,  스포츠등급분류 체계 강화한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792292&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-04",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156792293",
+    "posted_at_iso": "2026-12-04T00:12:33.768857+00:00",
+    "priority": "하",
+    "reason": "국가간 식품안전 협력 사안으로 학교 급식과 직접 연결되는 내용이 아니다",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "한-중, 식품 안전 협력 대응에 손잡아",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792293&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-04",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부"
+    ],
+    "item_id": "korea-kr-156792287",
+    "posted_at_iso": "2026-12-04T00:12:33.768864+00:00",
+    "priority": "하",
+    "reason": "항공권 운임 표시 실태점검으로 일반 소비자 대상이라 청소년 당사자성이나 관심사와 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "항공권 총액운임 실태점검… 기준 위반 15개사 적발",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792287&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-04&endDate=2026-12-04&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
