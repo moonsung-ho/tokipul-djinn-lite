@@ -82235,5 +82235,25 @@
     "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261205134259158",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-05",
+    "dept": "해양수산부",
+    "entities": [
+      "해양수산부",
+      "참다랑어"
+    ],
+    "item_id": "korea-kr-156792434",
+    "posted_at_iso": "2026-12-05T19:06:00.032818+00:00",
+    "priority": "하",
+    "reason": "원양어업 쿼터 협상 결과로 청소년의 일상이나 관심사와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양수산부)",
+    "title": "참다랑어 더 잡을 수 있게 되었다. 대형 참다랑어 어획 쿼터 75.8% 추가 확보",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792434&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
