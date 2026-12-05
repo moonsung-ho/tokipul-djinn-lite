@@ -82152,5 +82152,88 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792420&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-05&endDate=2026-12-05&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [
+      "외교부"
+    ],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-05",
+    "dept": "국가유산청",
+    "entities": [
+      "유네스코",
+      "한지",
+      "우간다"
+    ],
+    "item_id": "korea-kr-156792431",
+    "message_ts": "1796452465.522599",
+    "posted_at_iso": "2026-12-05T06:34:25.716866+00:00",
+    "priority": "중",
+    "reason": "한지 등 한국 문화유산의 유네스코 등재는 또래가 접할 만한 국제 문화 소식이지만 학생 생활과 직접적 연관은 없다.",
+    "source": "정책브리핑(국가유산청)",
+    "title": "제21차 유네스코 무형유산보호협약 정부간위원회 폐막",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792431&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-05&endDate=2026-12-05&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-05",
+    "dept": "고용노동부",
+    "entities": [
+      "리노공업",
+      "김영훈"
+    ],
+    "item_id": "korea-kr-156792428",
+    "posted_at_iso": "2026-12-05T06:34:25.716890+00:00",
+    "priority": "하",
+    "reason": "리노공업 노사 상생협약은 성인 노동 현장의 협약으로 청소년과 직접적 연결점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "(참고) 상생과 신뢰로 여는 K-반도체 도약, 「리노공업 노사 상생협약」 체결 김영훈 장관, 창립 48년 만에 첫 단협 및 노사 상생협약 체결한 리노공업 방문",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792428&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-05&endDate=2026-12-05&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-05",
+    "dept": "산업통상부",
+    "entities": [
+      "인도태평양통상기획팀"
+    ],
+    "item_id": "korea-kr-156792433",
+    "posted_at_iso": "2026-12-05T06:34:25.716901+00:00",
+    "priority": "하",
+    "reason": "남미 통상 확대는 성인 산업·무역 정책으로 청소년의 권리나 관심사와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "(참고자료)남미 거대 시장의 문을 다시 두드린다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792433&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-05&endDate=2026-12-05&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-05",
+    "dept": "중등교육과",
+    "entities": [
+      "위(Wee)센터",
+      "특수교육지원센터"
+    ],
+    "item_id": "sen-notice-20261205134259158",
+    "posted_at_iso": "2026-12-05T06:34:25.716909+00:00",
+    "priority": "하",
+    "reason": "Wee센터·특수교육지원센터 교사 전입 인원은 내부 인사 배치 자료일 뿐 학생의 규칙이나 일상에 직접 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "2027.3.1.자 교육(지원)청 위(Wee)센터 및 특수교육지원센터 전입 예상 교사 수",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261205134259158",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
