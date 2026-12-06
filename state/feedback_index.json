@@ -82423,5 +82423,64 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792445&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-06",
+    "dept": "고용노동부",
+    "entities": [
+      "근로복지공단 순천병원",
+      "박지연"
+    ],
+    "item_id": "korea-kr-156792470",
+    "posted_at_iso": "2026-12-06T18:34:01.044346+00:00",
+    "priority": "하",
+    "reason": "산재 보건의료 종사자 개인 수상 소식으로 성인 대상이며 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "\"산재노동자의 회복과 일터복귀를 함께한 21년\" 근로복지공단 순천병원 박지연 물리치료사, 2026년 대한민국 산재 보건의료 대상 수상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792470&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-06",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부",
+      "국토교통부"
+    ],
+    "item_id": "korea-kr-156792469",
+    "posted_at_iso": "2026-12-06T18:34:01.044372+00:00",
+    "priority": "하",
+    "reason": "건설현장 안전 공모전으로 대상이 성인 건설 노동자와 일반 국민이라 또래 당사자성이나 관심사로 이어지지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "국민 아이디어로 더 안전한 건설현장 만든다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792469&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-06",
+    "dept": "산림청",
+    "entities": [
+      "북부지방산림청"
+    ],
+    "item_id": "korea-kr-156792468",
+    "posted_at_iso": "2026-12-06T18:34:01.044379+00:00",
+    "priority": "하",
+    "reason": "산불 예방 순찰·점검은 행정 루틴성 공고로 구체적 사건이나 학생과의 접점이 보이지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "북부지방산림청, 막바지 산불 예방 계도·단속 및 화목보일러 점검 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792468&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
