@@ -82255,5 +82255,40 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792434&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-06",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156792436",
+    "message_ts": "1796520752.740779",
+    "posted_at_iso": "2026-12-06T01:32:33.096562+00:00",
+    "priority": "상",
+    "reason": "학생 마음건강은 토끼풀이 다뤄온 핵심 주제이며, 예방·위기지원 사업 내용을 확인하면 학교 현장에 적용되는 지원책을 취재할 각도가 있다",
+    "source": "정책브리핑(교육부)",
+    "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792436&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "상"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-06",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156792435",
+    "posted_at_iso": "2026-12-06T01:32:33.096588+00:00",
+    "priority": "하",
+    "reason": "대학생 대상 AI 구독료 지원 정책으로 중학생의 권리·일상과 직결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792435&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
