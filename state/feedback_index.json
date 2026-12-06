@@ -82290,5 +82290,121 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792435&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-06",
+    "dept": "국토교통부",
+    "entities": [],
+    "item_id": "korea-kr-156792438",
+    "message_ts": "1796538158.492269",
+    "posted_at_iso": "2026-12-06T06:22:38.945674+00:00",
+    "priority": "중",
+    "reason": "광역교통 계획은 통학에 간접적으로 영향을 줄 수 있으나 공청회 단계로 학생 대상 구체성이 부족하다",
+    "source": "정책브리핑(국토교통부)",
+    "title": "8일 광역교통 기본·시행계획 공청회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792438&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "중"
+  },
+  {
+    "also_from": [],
+    "channel_id": "C0BRLQBLGR3",
+    "collected": false,
+    "date": "2026-12-06",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "화성",
+      "연천"
+    ],
+    "item_id": "korea-kr-156792442",
+    "message_ts": "1796538159.091059",
+    "posted_at_iso": "2026-12-06T06:22:39.516178+00:00",
+    "priority": "중",
+    "reason": "불법매립 환경범죄 단속은 환경·안전 사안이지만 특정 지역의 법 집행 사건으로 또래 일상과는 간접적이다",
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "화성 불법매립 '구속 송치' 이어 연천도 적발… 업체 관계자 등 8명 추가 송치",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792442&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "중",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-06",
+    "dept": "국토교통부",
+    "entities": [],
+    "item_id": "korea-kr-156792439",
+    "posted_at_iso": "2026-12-06T06:22:39.516207+00:00",
+    "priority": "하",
+    "reason": "건설현장 노동자 안전 공모로 성인 노동 현장이 대상이라 또래와 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "국민 아이디어로 더 안전한 건설현장 만든다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792439&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-06",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "덕적도"
+    ],
+    "item_id": "korea-kr-156792441",
+    "posted_at_iso": "2026-12-06T06:22:39.516215+00:00",
+    "priority": "하",
+    "reason": "섬 지역 상수도 인프라 시범운영으로 또래의 권리·관심사와 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "섬마을 물 걱정 덜어줄 덕적도 지하수저류댐, 시범운영 시작",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792441&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-06",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "유엔 물 회의"
+    ],
+    "item_id": "korea-kr-156792443",
+    "posted_at_iso": "2026-12-06T06:22:39.516222+00:00",
+    "priority": "하",
+    "reason": "중동 녹색산업 수주 지원 등 성인 대상 외교·경제 사안으로 또래와 직접 이어지지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "유엔 물 회의서 물 외교의 지평 넓히고, 중동 녹색산업 수주 지원도 함께 나선다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792443&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [
+      "해양수산부"
+    ],
+    "collected": true,
+    "date": "2026-12-06",
+    "dept": "외교부",
+    "entities": [
+      "북극협력주간",
+      "부산"
+    ],
+    "item_id": "korea-kr-156792440",
+    "posted_at_iso": "2026-12-06T06:22:39.516235+00:00",
+    "priority": "하",
+    "reason": "전문가·정부 간 북극 협력 행사로 또래가 참여하거나 영향받을 지점이 보이지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "협력으로 열어가는 북극의 미래, '2026 북극협력주간' 부산에서 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792440&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-06&endDate=2026-12-06&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
