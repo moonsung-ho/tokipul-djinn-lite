@@ -82832,5 +82832,351 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792491&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "해양경찰청",
+    "entities": [
+      "해양경찰청"
+    ],
+    "item_id": "korea-kr-156792593",
+    "posted_at_iso": "2026-12-07T06:50:21.780493+00:00",
+    "priority": "하",
+    "reason": "해경 자체 예산 확정 소식으로 또래와 연결고리가 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "\"해양주권 단단하게, 국민바다 안전하게\"... 해양경찰청, 2027년 예산 2조 2,506억원 확정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792593&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "대변인",
+    "entities": [
+      "대변인"
+    ],
+    "item_id": "sen-notice-20261207150536299",
+    "posted_at_iso": "2026-12-07T06:50:21.780525+00:00",
+    "priority": "하",
+    "reason": "소셜미디어 운영 용역 평가위원 모집은 절차성 공고로 학생과 직접 닿지 않는다",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "2027년 서울시교육청 소셜미디어 운영 용역 사업 제안서 평가위원(후보자) 모집 공고",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261207150536299",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청",
+      "청년다방"
+    ],
+    "item_id": "korea-kr-156792582",
+    "posted_at_iso": "2026-12-07T06:50:21.780536+00:00",
+    "priority": "하",
+    "reason": "기관 홍보 협력 소식으로 또래의 삶과 직접 관련이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "K-푸드와 함께 국민 일상 속으로... 방위사업청, 청년다방과 홍보 협력",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792582&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청",
+      "법제처"
+    ],
+    "item_id": "korea-kr-156792589",
+    "posted_at_iso": "2026-12-07T06:50:21.780544+00:00",
+    "priority": "하",
+    "reason": "국방반도체 입법 간담회는 산업·입법 실무 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "[방위사업청·법제처 공동] 국방반도체산업 생태계 조성을 위한좋은 입법 함께 만들어 간다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792589&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156792596",
+    "posted_at_iso": "2026-12-07T06:50:21.780552+00:00",
+    "priority": "하",
+    "reason": "경찰 조직 내부 비전 선포로 또래와 직접 이어지지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "경찰청, '국민이 신뢰하는 인권경찰' 비전 선포",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792596&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156792576",
+    "posted_at_iso": "2026-12-07T06:50:21.780599+00:00",
+    "priority": "하",
+    "reason": "경찰청 예산 편성은 기관 재정 사안으로 또래와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "경찰청, 2027년 예산 15조 460억 원 편성",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792576&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "국가데이터처",
+    "entities": [
+      "국가데이터처"
+    ],
+    "item_id": "korea-kr-156792580",
+    "posted_at_iso": "2026-12-07T06:50:21.780612+00:00",
+    "priority": "하",
+    "reason": "기관 내부 포상 소식으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가데이터처)",
+    "title": "국가데이터처, 2026년 적극행정 우수공무원 및 우수부서 포상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792580&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "해양경찰청",
+    "entities": [
+      "해양경찰청",
+      "필리핀"
+    ],
+    "item_id": "korea-kr-156792594",
+    "posted_at_iso": "2026-12-07T06:50:21.780623+00:00",
+    "priority": "하",
+    "reason": "해외 마약단속 국제공조는 또래의 일상이나 관심사와 거리가 멀다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "국경 없는 해상 마약범죄 원천 차단... 해경청, 필리핀 마약단속청과 국제 공조 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792594&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "재정경제부",
+    "entities": [
+      "재정경제부"
+    ],
+    "item_id": "korea-kr-156792581",
+    "posted_at_iso": "2026-12-07T06:50:21.780634+00:00",
+    "priority": "하",
+    "reason": "국제탄소시장 투자포럼은 기업·투자자 대상 사안으로 또래와 거리가 멀다",
+    "slack_skipped": true,
+    "source": "정책브리핑(재정경제부)",
+    "title": "국제탄소시장 투자포럼에서 온실가스 감축사업 발굴과 투자 기회 모색",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792581&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "산업통상부",
+    "entities": [
+      "산업통상부"
+    ],
+    "item_id": "korea-kr-156792571",
+    "posted_at_iso": "2026-12-07T06:50:21.780645+00:00",
+    "priority": "하",
+    "reason": "탄소국경조정제도 기업지원 설명회는 기업 대상 경제정책으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "내년부터 유럽연합 탄소국경조정제도 비용 부담… 정부, 기업지원 위해 제14차 합동 설명회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792571&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청"
+    ],
+    "item_id": "korea-kr-156792588",
+    "posted_at_iso": "2026-12-07T06:50:21.780657+00:00",
+    "priority": "하",
+    "reason": "국방 기술 관련 민간협력 소식으로 또래와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "민간 혁신기술에서 국방의 미래를 찾는다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792588&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "법제처",
+    "entities": [
+      "법제처"
+    ],
+    "item_id": "korea-kr-156792583",
+    "posted_at_iso": "2026-12-07T06:50:21.780671+00:00",
+    "priority": "하",
+    "reason": "기관 내부 포상 소식으로 인사성 자료에 해당한다",
+    "slack_skipped": true,
+    "source": "정책브리핑(법제처)",
+    "title": "법제처, 제4회 특별성과 포상 수여",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792583&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "산림청",
+    "entities": [
+      "북부지방산림청",
+      "강원권역"
+    ],
+    "item_id": "korea-kr-156792592",
+    "posted_at_iso": "2026-12-07T06:50:21.780683+00:00",
+    "priority": "하",
+    "reason": "산림 방제 실무협의회는 행정 실무 사안으로 또래와 닿지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "북부지방산림청, 2027년 강원권역 국가방제벨트 구축을 위한 실무협의회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792592&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "새만금개발청",
+    "entities": [
+      "새만금개발청"
+    ],
+    "item_id": "korea-kr-156792584",
+    "posted_at_iso": "2026-12-07T06:50:21.780695+00:00",
+    "priority": "하",
+    "reason": "산업단지 시설 제설 대응은 행정 실무 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(새만금개발청)",
+    "title": "새만금 국가산업단지, 겨울철 선제적 제설 대응체계 가동",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792584&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부"
+    ],
+    "item_id": "korea-kr-156792579",
+    "posted_at_iso": "2026-12-07T06:50:21.780727+00:00",
+    "priority": "하",
+    "reason": "재생에너지 지역협력사업은 기후 주제와 비슷하나 대상이 지자체·사업자로 또래와 직접 이어지지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "재생에너지 100GW, 지역이 함께 뛴다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792579&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청"
+    ],
+    "item_id": "korea-kr-156792587",
+    "posted_at_iso": "2026-12-07T06:50:21.780739+00:00",
+    "priority": "하",
+    "reason": "한미 방산협력은 성인 국방정책 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "한-미 방산협력, 실질적 성과 창출의 새로운 단계로",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792587&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "해양경찰청",
+    "entities": [
+      "해양경찰청"
+    ],
+    "item_id": "korea-kr-156792595",
+    "posted_at_iso": "2026-12-07T06:50:21.780751+00:00",
+    "priority": "하",
+    "reason": "해상 마약 단속은 성인 대상 치안 사안으로 또래와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "해경청_ '해상 마약 밀반입·투약' 원천차단 전면전 실행",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792595&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "지식재산처",
+    "entities": [
+      "지식재산처"
+    ],
+    "item_id": "korea-kr-156792572",
+    "posted_at_iso": "2026-12-07T06:50:21.780764+00:00",
+    "priority": "하",
+    "reason": "기업의 해외 기술·지식재산 보호는 성인 기업 대상 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(지식재산처)",
+    "title": "해외로 나가는 우리 기업의 기술·지식재산을 지킨다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792572&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
