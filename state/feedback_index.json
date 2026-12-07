@@ -83485,5 +83485,180 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792602&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-07&endDate=2026-12-07&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부"
+    ],
+    "item_id": "korea-kr-156792667",
+    "posted_at_iso": "2026-12-07T23:38:10.475794+00:00",
+    "priority": "하",
+    "reason": "철도 안전 제도 정비로 일반 승객 대상이며 학생 통학과의 직접 연결이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "\"철도 안전 사각지대 없앤다\" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792667&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156792671",
+    "posted_at_iso": "2026-12-07T23:38:10.475816+00:00",
+    "priority": "하",
+    "reason": "수출기업 대상 규제정보로 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "K-푸드 수출현장 부담 완화 위해 해외 식품안전규제 정보 확대",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792671&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156792675",
+    "posted_at_iso": "2026-12-07T23:38:10.475822+00:00",
+    "priority": "하",
+    "reason": "범용 건강 홍보자료로 청소년을 특정하는 내용이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "[보도참고] 겨울철 필수품, 보건용 마스크 올바르게 착용하세요",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792675&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부"
+    ],
+    "item_id": "korea-kr-156792673",
+    "posted_at_iso": "2026-12-07T23:38:10.475851+00:00",
+    "priority": "하",
+    "reason": "기업 지원 정책으로 청소년과 직접 접점이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "신성장 4대 분야 혁신기업 300개사 발굴... 글로벌 선도기업으로 육성",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792673&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "외교부",
+    "entities": [
+      "외교부",
+      "아프가니스탄",
+      "파키스탄"
+    ],
+    "item_id": "korea-kr-156792669",
+    "posted_at_iso": "2026-12-07T23:38:10.475855+00:00",
+    "priority": "하",
+    "reason": "외교 전문 사안으로 또래가 바로 체감할 접점이 약하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "아프가니스탄·파키스탄 특별대표, 아프간 문제 주요국 특사회의 참석 결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792669&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "소방청",
+    "entities": [
+      "소방청"
+    ],
+    "item_id": "korea-kr-156792670",
+    "posted_at_iso": "2026-12-07T23:38:10.475862+00:00",
+    "priority": "하",
+    "reason": "소방공무원 대상 경연대회로 청소년과 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(소방청)",
+    "title": "전국소방기술경연대회, '산불진화' 종목 신설 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792670&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부"
+    ],
+    "item_id": "korea-kr-156792672",
+    "posted_at_iso": "2026-12-07T23:38:10.475867+00:00",
+    "priority": "하",
+    "reason": "벤처투자 행사로 성인 투자자·기업 대상 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "중기부, 글로벌 투자자본과 국내 벤처생태계를 잇는  「K-벤처 인베스트먼트 커넥트 2026」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792672&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "국무조정실",
+    "entities": [
+      "국무조정실",
+      "한성숙"
+    ],
+    "item_id": "korea-kr-156792666",
+    "posted_at_iso": "2026-12-07T23:38:10.475872+00:00",
+    "priority": "하",
+    "reason": "우주산업 경쟁력 간담회는 산업·정책 사안으로 과학 성과가 아니라 성인 산업계 대상이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 한성숙 국무총리 주재 우주산업 경쟁력 강화 간담회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792666&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "법무부",
+    "entities": [
+      "법무부",
+      "이용철"
+    ],
+    "item_id": "korea-kr-156792631",
+    "posted_at_iso": "2026-12-07T23:38:10.475878+00:00",
+    "priority": "하",
+    "reason": "출입국심사 관광 활성화는 성인 여행객·행정 대상 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(법무부)",
+    "title": "대한민국 관광은 공항 입국장에서부터 시작,  신속·정확한 출입국심사로 관광 활성화 지원",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792631&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
