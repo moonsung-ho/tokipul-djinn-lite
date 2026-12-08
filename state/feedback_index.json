@@ -84068,5 +84068,24 @@
     "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192741&step1=3&step2=1",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "정책기획관",
+    "entities": [
+      "공약평가단"
+    ],
+    "item_id": "sen-notice-20261207110651523",
+    "posted_at_iso": "2026-12-08T10:12:38.931111+00:00",
+    "priority": "하",
+    "reason": "학생 참여형이지만 공약평가단 추가모집은 절차성 공고로 구체적 정책 내용이 없다",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "공약평가단 학생 추가모집 공고",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261207110651523",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
