@@ -83660,5 +83660,413 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792631&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "방송미디어통신위원회"
+    ],
+    "item_id": "korea-kr-156792783",
+    "posted_at_iso": "2026-12-08T09:48:19.416156+00:00",
+    "priority": "하",
+    "reason": "디지털윤리 비전 선포는 선언적 발표로 실제 처분이 아니다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "'신뢰와 책임으로 여는 안전한 디지털 세상', 새로운 디지털윤리 비전 선포",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792783&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부",
+      "정의로운전환 특별지구"
+    ],
+    "item_id": "korea-kr-156792791",
+    "posted_at_iso": "2026-12-08T09:48:19.416181+00:00",
+    "priority": "하",
+    "reason": "산업전환 특별지구 신청은 성인 노동자 대상 정책이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "(참고) 노동과 함께하는 산업전환, '정의로운전환 특별지구' 오늘부터 신청",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792791&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부",
+      "동서울변환소"
+    ],
+    "item_id": "korea-kr-156792793",
+    "posted_at_iso": "2026-12-08T09:48:19.416190+00:00",
+    "priority": "하",
+    "reason": "전력망 인프라 협의 부결은 지역 전문 사안으로 또래와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "(참고) 동서울변환소 증설사업 협의서안 부결",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792793&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국무조정실",
+    "entities": [
+      "국무조정실",
+      "국가통계위원회"
+    ],
+    "item_id": "korea-kr-156792794",
+    "posted_at_iso": "2026-12-08T09:48:19.416198+00:00",
+    "priority": "하",
+    "reason": "국가통계위원회 개최는 행정 실무 회의로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 한성숙 국무총리, 국가통계위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792794&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156792786",
+    "posted_at_iso": "2026-12-08T09:48:19.416240+00:00",
+    "priority": "하",
+    "reason": "동물대체시험법 활용은 전문 규제 사안으로 또래 관심과 거리가 멀다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "[보도참고] 생명 존중과 과학의 만남 식약처, 동물대체시험법 활용 높인다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792786&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "통일부",
+    "entities": [
+      "통일부"
+    ],
+    "item_id": "korea-kr-156792792",
+    "posted_at_iso": "2026-12-08T09:48:19.416266+00:00",
+    "priority": "하",
+    "reason": "남북 기후환경 학술 포럼은 전문가 대상 행사로 또래 접점이 약하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(통일부)",
+    "title": "「남북 기후환경 민관협의회 학술 포럼」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792792&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부",
+      "엔비디아"
+    ],
+    "item_id": "korea-kr-156792777",
+    "posted_at_iso": "2026-12-08T09:48:19.416276+00:00",
+    "priority": "하",
+    "reason": "기지국 기술 협력은 통신 산업 사안으로 또래 일상과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "과기정통부, 엔비디아와 함께 차세대 지능형 기지국 혁신 선도",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792777&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156792787",
+    "posted_at_iso": "2026-12-08T09:48:19.416286+00:00",
+    "priority": "하",
+    "reason": "의료기관 정보보호 강화 논의는 성인 의료계 대상 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792787&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국방부",
+    "entities": [
+      "국방부"
+    ],
+    "item_id": "korea-kr-156792796",
+    "posted_at_iso": "2026-12-08T09:48:19.416298+00:00",
+    "priority": "하",
+    "reason": "방산업체 CEO 간담회는 성인 산업계 대상 행사다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "국방부, 「방산업체 CEO 간담회」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792796&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국방부",
+    "entities": [
+      "국방부",
+      "카메룬"
+    ],
+    "item_id": "korea-kr-156792798",
+    "posted_at_iso": "2026-12-08T09:48:19.416310+00:00",
+    "priority": "하",
+    "reason": "국방 외교 동정으로 청소년 일상과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "국방부장관, 카메룬 국방장관과 양자회담",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792798&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국방부",
+    "entities": [
+      "국방부",
+      "폴란드"
+    ],
+    "item_id": "korea-kr-156792797",
+    "posted_at_iso": "2026-12-08T09:48:19.416321+00:00",
+    "priority": "하",
+    "reason": "국방 외교 동정으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "국방부장관, 폴란드 국방차관 접견",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792797&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국세청",
+    "entities": [
+      "국세청",
+      "세무사 자격시험"
+    ],
+    "item_id": "korea-kr-156792795",
+    "posted_at_iso": "2026-12-08T09:48:19.416331+00:00",
+    "priority": "하",
+    "reason": "세무사 자격시험은 성인 대상 자격시험으로 중학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국세청)",
+    "title": "국세청, 제63회 세무사 자격시험 부정행위자 합격 취소",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792795&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156792781",
+    "posted_at_iso": "2026-12-08T09:48:19.416342+00:00",
+    "priority": "하",
+    "reason": "노동감독관 시상은 성인 노동 현장 대상 소식이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "노동자 권리를 지킨 현장의 영웅들 「`26년 올해의 노동감독관 및 산업안전감독관」 선정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792781&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "농림축산식품부",
+    "entities": [
+      "농림축산식품부"
+    ],
+    "item_id": "korea-kr-156792785",
+    "posted_at_iso": "2026-12-08T09:48:19.416354+00:00",
+    "priority": "하",
+    "reason": "농림위성 데이터 활용 논의는 전문가·농업계 대상 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "농식품부, 데이터 기반 스마트농정 가속화 '농림위성 데이터가 바꾸는 농업의 미래' 논의의 장 마련",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792785&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부"
+    ],
+    "item_id": "korea-kr-156792745",
+    "posted_at_iso": "2026-12-08T09:48:19.416362+00:00",
+    "priority": "하",
+    "reason": "자율주행 업계 타운홀 미팅은 전문가·업계 대상 회의다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "무인 자율주행 상용화 골든타임…정부·업계 머리 맞대",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792745&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국방부",
+    "entities": [
+      "국방부",
+      "미래국방전략위원회"
+    ],
+    "item_id": "korea-kr-156792780",
+    "posted_at_iso": "2026-12-08T09:48:19.416383+00:00",
+    "priority": "하",
+    "reason": "미래국방전략위원회 회의는 국방 정책 실무로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "미래국방전략위원회, 제2회 전체회의 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792780&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "산림청",
+    "entities": [
+      "산림청",
+      "국립한국자생식물원"
+    ],
+    "item_id": "korea-kr-156792800",
+    "posted_at_iso": "2026-12-08T09:48:19.416394+00:00",
+    "priority": "하",
+    "reason": "산림청 시설 준공식 행사로 청소년 당사자성이나 관심사와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청 국산목재 활용 자생식물 종자 공급센터 준공식 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792800&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156792789",
+    "posted_at_iso": "2026-12-08T09:48:19.416404+00:00",
+    "priority": "하",
+    "reason": "생명윤리 전문위원회 운영은 성인 전문가 대상 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "인간 존엄과 인권 기반 공공 생명윤리 확립 위한 전문위원회 운영 본격화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792789&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "국가데이터처",
+    "entities": [
+      "국가데이터처",
+      "국가통계위원회"
+    ],
+    "item_id": "korea-kr-156792790",
+    "posted_at_iso": "2026-12-08T09:48:19.416416+00:00",
+    "priority": "하",
+    "reason": "국가통계위원회 개최는 행정 실무 회의로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가데이터처)",
+    "title": "제24차 국가통계위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792790&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-08",
+    "dept": "외교부",
+    "entities": [
+      "외교부",
+      "인도기업"
+    ],
+    "item_id": "korea-kr-156792801",
+    "posted_at_iso": "2026-12-08T09:48:19.416427+00:00",
+    "priority": "하",
+    "reason": "성인 경제계 대상 간담회로 청소년과 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "제2차 한국진출 인도기업 간담회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792801&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-08&endDate=2026-12-08&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-07",
+    "dept": "",
+    "entities": [],
+    "item_id": "sen-press-192741",
+    "posted_at_iso": "2026-12-08T09:48:19.416440+00:00",
+    "priority": "하",
+    "reason": "시민 전체를 대상으로 한 홍보 캠페인으로 학생 규칙이나 또래 관심사와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "서울시교육청 보도자료",
+    "title": "시민과 함께하는 「서울, 모두를 위한 기본교육」 온라인 캠페인 추진",
+    "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192741&step1=3&step2=1",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
