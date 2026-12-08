@@ -84087,5 +84087,45 @@
     "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261207110651523",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부",
+      "디지털 건설기준"
+    ],
+    "item_id": "korea-kr-156792837",
+    "posted_at_iso": "2026-12-08T21:48:32.389782+00:00",
+    "priority": "하",
+    "reason": "건설기준 디지털화는 설계·시공 실무 행정으로 청소년의 권리나 관심사와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "\"디지털 건설기준으로,  설계·시공을 보다 효율적이고 안전하게\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792837&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "대가래",
+      "낙동강생물자원관"
+    ],
+    "item_id": "korea-kr-156792838",
+    "posted_at_iso": "2026-12-08T21:48:32.389807+00:00",
+    "priority": "하",
+    "reason": "담수식물 성분 연구는 전문 생물자원 연구 성과로 또래가 알아야 할 과학적 의미나 당사자성이 뚜렷하지 않다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "담수식물 '대가래'에서 피부 미백 효능 확인",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792838&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
