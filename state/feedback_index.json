@@ -84692,5 +84692,97 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792990&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-10",
+    "dept": "질병관리청",
+    "entities": [],
+    "item_id": "korea-kr-156793048",
+    "posted_at_iso": "2026-12-09T22:04:37.907509+00:00",
+    "priority": "하",
+    "reason": "희귀질환자 의료비 지원은 전연령 대상 복지제도로 청소년이 직접 등장하지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(질병관리청)",
+    "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793048&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-10&endDate=2026-12-10&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-10",
+    "dept": "기후에너지환경부",
+    "entities": [],
+    "item_id": "korea-kr-156793049",
+    "posted_at_iso": "2026-12-09T22:04:37.907569+00:00",
+    "priority": "하",
+    "reason": "야생생물 소재은행 분양은 산업·연구 대상 사업으로 또래와 연결고리가 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "섬·연안 야생생물 기능성 소재은행 문연다… 항산화 등 효능별로 맞춤 분양",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793049&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-10&endDate=2026-12-10&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "통일부",
+    "entities": [
+      "통일부"
+    ],
+    "item_id": "korea-kr-156793036",
+    "posted_at_iso": "2026-12-09T22:04:37.907581+00:00",
+    "priority": "하",
+    "reason": "이미 종료된 공모전 시상식 소식으로 또래가 참여할 여지나 알아야 할 시의성이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(통일부)",
+    "title": "「2026 평화 통일미래 콘텐츠 공모전」 시상식 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793036&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-10&endDate=2026-12-10&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156793035",
+    "posted_at_iso": "2026-12-09T22:04:37.907590+00:00",
+    "priority": "하",
+    "reason": "공공외교위원회는 성인·외교 실무 기구로 또래와 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "제12차 공공외교위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793035&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-10&endDate=2026-12-10&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "우주항공청",
+    "entities": [
+      "국가우주위원회",
+      "우주항공청"
+    ],
+    "item_id": "korea-kr-156793001",
+    "posted_at_iso": "2026-12-09T22:04:37.907601+00:00",
+    "priority": "하",
+    "reason": "위원회 개최를 앞둔 사전브리핑으로 실질 내용이 없는 절차성 자료다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(우주항공청)",
+    "title": "제6회 국가우주위원회 사전브리핑",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793001&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-10&endDate=2026-12-10&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
