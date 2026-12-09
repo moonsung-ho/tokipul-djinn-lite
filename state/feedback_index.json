@@ -84127,5 +84127,256 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792838&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "행정안전부",
+    "entities": [],
+    "item_id": "korea-kr-156792957",
+    "posted_at_iso": "2026-12-09T06:28:35.142121+00:00",
+    "priority": "하",
+    "reason": "행정안전부 자체 행사로 재난 당사자나 학생과의 접점이 보이지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "\"여러분의 헌신으로 대한민국은 안전합니다\" '2026 안전동행 한마음' 행사 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792957&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "인사혁신처",
+    "entities": [
+      "인사혁신처"
+    ],
+    "item_id": "korea-kr-156792943",
+    "posted_at_iso": "2026-12-09T06:28:35.142149+00:00",
+    "priority": "하",
+    "reason": "공직윤리 시스템 우수 선정 소식으로 행정 내부 성과라 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(인사혁신처)",
+    "title": "'재산신고 대상자 확인 한 번에' 공직윤리 우수 선정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792943&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "농림축산식품부",
+    "entities": [
+      "농림축산식품부"
+    ],
+    "item_id": "korea-kr-156792930",
+    "posted_at_iso": "2026-12-09T06:28:35.142158+00:00",
+    "priority": "하",
+    "reason": "AI 농식품 기업 간담회로 대상이 기업·성인이라 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "AI 제품, 현장 실증을 넘어 시장으로, 농식품부 장관, 신속상용화 기업 간담회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792930&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "외교부",
+    "entities": [
+      "외교부",
+      "APEC",
+      "베트남"
+    ],
+    "item_id": "korea-kr-156792952",
+    "posted_at_iso": "2026-12-09T06:28:35.142165+00:00",
+    "priority": "하",
+    "reason": "APEC 후속 외교 활동으로 외교 실무 사안이라 또래와의 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "경주 APEC의 성과를  베트남으로 이어나가기 위한 활동 전개",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792952&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156792935",
+    "posted_at_iso": "2026-12-09T06:28:35.142172+00:00",
+    "priority": "하",
+    "reason": "경찰청 재난관리평가 우수기관 표창으로 기관 내부 성과 소식이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "경찰청, 재난관리평가 우수기관 선정  '국무총리 표창' 수상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792935&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "행정중심복합도시건설청",
+    "entities": [
+      "행정중심복합도시건설청",
+      "세종 국가상징구역"
+    ],
+    "item_id": "korea-kr-156792948",
+    "posted_at_iso": "2026-12-09T06:28:35.142179+00:00",
+    "priority": "하",
+    "reason": "세종 국가상징구역 조성 관련 국민자문단 활동으로 도시계획 사안이라 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정중심복합도시건설청)",
+    "title": "국민이 그리는 세종 국가상징구역, 국민자문단 '모두랑'이 국민제안서에 담았다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792948&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "법제처",
+    "entities": [
+      "법제처"
+    ],
+    "item_id": "korea-kr-156792959",
+    "posted_at_iso": "2026-12-09T06:28:35.142188+00:00",
+    "priority": "하",
+    "reason": "중소기업 규제 개선 간담회로 대상이 성인·기업이며 청소년과 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(법제처)",
+    "title": "법제처, 중소기업의 발목을 잡는 규제, 현장에서 듣고 개선한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792959&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156792932",
+    "posted_at_iso": "2026-12-09T06:28:35.142194+00:00",
+    "priority": "하",
+    "reason": "보건소 통합돌봄 우수사례 공유로 대상이 노인·성인 돌봄 정책이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792932&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "소방청",
+    "entities": [
+      "소방청"
+    ],
+    "item_id": "korea-kr-156792944",
+    "posted_at_iso": "2026-12-09T06:28:35.142200+00:00",
+    "priority": "하",
+    "reason": "소방산업 기업 시상식으로 산업계 대상 행사라 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(소방청)",
+    "title": "소방청, '제18회 대한민국 소방산업대상' 시상식 개최...소방산업 혁신 이끈 기업·기술 포상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792944&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156792933",
+    "posted_at_iso": "2026-12-09T06:28:35.142210+00:00",
+    "priority": "하",
+    "reason": "요양병원 간병서비스 공청회로 대상이 노인·성인 의료 정책이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792933&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부",
+      "노사발전재단",
+      "케이조선"
+    ],
+    "item_id": "korea-kr-156792958",
+    "posted_at_iso": "2026-12-09T06:28:35.142217+00:00",
+    "priority": "하",
+    "reason": "조선업 중장년 고용 대책으로 성인 노동 정책이라 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "조선업 인력난, 중장년에서 해답 찾는다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792958&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "통일부",
+    "entities": [
+      "통일부",
+      "하나원 화천분소"
+    ],
+    "item_id": "korea-kr-156792953",
+    "posted_at_iso": "2026-12-09T06:28:35.142224+00:00",
+    "priority": "하",
+    "reason": "탈북민 정착지원 시설의 전시 행사로 청소년 일반과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(통일부)",
+    "title": "하나원 화천분소, 「평화 ON, 새로운 시선」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792953&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-09",
+    "dept": "인사혁신처",
+    "entities": [
+      "인사혁신처"
+    ],
+    "item_id": "korea-kr-156792955",
+    "posted_at_iso": "2026-12-09T06:28:35.142230+00:00",
+    "priority": "하",
+    "reason": "공직자 표창 인사성 소식으로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(인사혁신처)",
+    "title": "해외시장 진출 지원 등 공직서 활약한 전문가 9명 표창",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792955&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-09&endDate=2026-12-09&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
