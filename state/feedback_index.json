@@ -85629,5 +85629,22 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793433&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-11&endDate=2026-12-11&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-11",
+    "dept": "산림청",
+    "entities": [],
+    "item_id": "korea-kr-156793435",
+    "posted_at_iso": "2026-12-11T21:45:23.036362+00:00",
+    "priority": "하",
+    "reason": "산림토양 데이터 관리라는 행정 실무 사안으로 또래와 이어지는 지점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, 과학적 산림토양 데이터로 취약지 선제 관리 나선다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793435&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
