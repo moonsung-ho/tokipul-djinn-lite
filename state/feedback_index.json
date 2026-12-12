@@ -85646,5 +85646,102 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793435&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-12",
+    "dept": "인사혁신처",
+    "entities": [
+      "인사혁신처"
+    ],
+    "item_id": "korea-kr-156793459",
+    "posted_at_iso": "2026-12-12T14:02:12.716356+00:00",
+    "priority": "하",
+    "reason": "공직윤리시스템 전산 표출 방식 개선은 공직자 행정 실무로 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(인사혁신처)",
+    "title": "\"공직윤리시스템 전산 표출 방식 개선하겠습니다\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793459&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-12",
+    "dept": "해양경찰청",
+    "entities": [
+      "해양경찰청"
+    ],
+    "item_id": "korea-kr-156793458",
+    "posted_at_iso": "2026-12-12T14:02:12.716379+00:00",
+    "priority": "하",
+    "reason": "해양 치안 행정의 AI 전환 성과공유회로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793458&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-12",
+    "dept": "해양경찰청",
+    "entities": [
+      "해양경찰청"
+    ],
+    "item_id": "korea-kr-156793455",
+    "posted_at_iso": "2026-12-12T14:02:12.716387+00:00",
+    "priority": "하",
+    "reason": "해양 마약범죄 현장 예방활동으로 대상이 성인·해상 종사자이며 또래와 직접 이어지지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "해경청, 현장 밀착형 예방활동으로해양 마약범죄 선제 차단",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793455&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-12",
+    "dept": "해양경찰청",
+    "entities": [
+      "해양경찰청",
+      "한국선급"
+    ],
+    "item_id": "korea-kr-156793456",
+    "posted_at_iso": "2026-12-12T14:02:12.716422+00:00",
+    "priority": "하",
+    "reason": "해경청과 선급 간 업무협약으로 청소년과 무관한 기관 간 협력 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "해양경찰청-한국선급 맞손... 현장업무 중심 협력 분야 확대",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793456&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-11",
+    "dept": "산림청",
+    "entities": [
+      "산림청",
+      "강원"
+    ],
+    "item_id": "korea-kr-156793423",
+    "posted_at_iso": "2026-12-12T14:02:12.716431+00:00",
+    "priority": "하",
+    "reason": "강원 산간지역 한정 폭설 예찰 활동으로 서울 또래의 일상과 직접 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "산림청, 강원 산간지역 폭설 피해 선제적 예찰 나서",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793423&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-12&endDate=2026-12-12&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
