@@ -87588,5 +87588,362 @@
     "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192795&step1=3&step2=1",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "방송미디어통신위원회"
+    ],
+    "item_id": "korea-kr-156794102",
+    "posted_at_iso": "2026-12-16T14:00:41.622757+00:00",
+    "priority": "하",
+    "reason": "위원회 정기 회의 결과로 구체 내용 없이 절차성 공지에 그친다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "2026년 제58차 위원회 결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794102&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "국무조정실",
+    "entities": [
+      "국무조정실"
+    ],
+    "item_id": "korea-kr-156794086",
+    "posted_at_iso": "2026-12-16T14:00:41.622792+00:00",
+    "priority": "하",
+    "reason": "지속가능발전 국가위원회 위촉식 수준으로 구체 내용 없이 전문가·성인 위원 구성에 그친다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 지속가능발전 국가위원회 위촉식 및 1차 회의",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794086&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "국토교통부",
+    "entities": [
+      "정의경"
+    ],
+    "item_id": "korea-kr-156794116",
+    "posted_at_iso": "2026-12-16T14:00:41.622801+00:00",
+    "priority": "하",
+    "reason": "교통약자용 광역버스 도입 동정 기사로 대상이 성인·장애인 위주이며 청소년과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "[장관동정] 정의경 제2차관, \"교통약자도 광역버스를 불편없이 이용하도록 도입 준비에 만전\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794116&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156794091",
+    "posted_at_iso": "2026-12-16T14:00:41.622809+00:00",
+    "priority": "하",
+    "reason": "공무직 노동 행정 실무위원회로 성인 노동 사안이며 청소년과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "「공무직위원회 실무위원회」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794091&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156794097",
+    "posted_at_iso": "2026-12-16T14:00:41.622817+00:00",
+    "priority": "하",
+    "reason": "문신시술업 종사자 대상 법령 설명회로 청소년과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "「문신사법」 시행 준비 만전, 주요 내용 사전 안내해 현장 종사자 궁금증 해소",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794097&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156794090",
+    "posted_at_iso": "2026-12-16T14:00:41.622846+00:00",
+    "priority": "하",
+    "reason": "경찰 협력단체 시상식으로 내용상 청소년과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "경찰청, 2026년 으뜸 협력단체 시상식 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794090&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "관세청",
+    "entities": [
+      "관세청"
+    ],
+    "item_id": "korea-kr-156794099",
+    "posted_at_iso": "2026-12-16T14:00:41.622862+00:00",
+    "priority": "하",
+    "reason": "가상자산거래소 대상 시장질서 협력으로 성인 금융시장 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(관세청)",
+    "title": "관세청, 가상자산거래소들과 손잡고 건전한 시장질서 확립에 나선다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794099&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "국방부",
+    "entities": [
+      "국방홍보원",
+      "국회사무처"
+    ],
+    "item_id": "korea-kr-156794100",
+    "posted_at_iso": "2026-12-16T14:00:41.622869+00:00",
+    "priority": "하",
+    "reason": "방송협력 업무협약 체결 수준으로 실제 처분이 아니라 언론 당사자성에도 못 미친다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "국방홍보원-국회사무처, 국민의 알 권리 증진 위한 방송 협력 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794100&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "SK텔링크"
+    ],
+    "item_id": "korea-kr-156794106",
+    "posted_at_iso": "2026-12-16T14:00:41.622876+00:00",
+    "priority": "하",
+    "reason": "성인 대상 국제전화 요금제 소비자 피해 제재로 청소년과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "국제전화 구독형 요금제 부당 가입시킨 SK텔링크㈜에 과징금 등 제재",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794106&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "외교부",
+    "entities": [
+      "김진아"
+    ],
+    "item_id": "korea-kr-156794113",
+    "posted_at_iso": "2026-12-16T14:00:41.622883+00:00",
+    "priority": "하",
+    "reason": "유엔 인권기구 위원장단과의 외교 간담회로 내용이 추상적이며 청소년과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "김진아 외교부 2차관 – 유엔 인권협약기구 위원장단 간담회(12.16.) 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794113&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "농림축산식품부",
+    "entities": [],
+    "item_id": "korea-kr-156794111",
+    "posted_at_iso": "2026-12-16T14:00:41.622889+00:00",
+    "priority": "하",
+    "reason": "농업인 대상 행정서비스 홍보로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "농업인 곁으로 한 걸음 더, 농업e지로 통하다!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794111&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "농림축산식품부",
+    "entities": [],
+    "item_id": "korea-kr-156794096",
+    "posted_at_iso": "2026-12-16T14:00:41.622903+00:00",
+    "priority": "하",
+    "reason": "농식품 벤처·창업기업 판로 지원으로 청소년과 무관한 산업 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "대·중견기업, 농식품 벤처·창업기업과 손잡고 우수제품 발굴·소비층 확대 성공!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794096&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "기본사회위원회",
+    "entities": [
+      "기본사회위원회"
+    ],
+    "item_id": "korea-kr-156794112",
+    "posted_at_iso": "2026-12-16T14:00:41.622914+00:00",
+    "priority": "하",
+    "reason": "기본사회 국제포럼으로 대상이 전문가·성인이며 청소년과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기본사회위원회)",
+    "title": "세계가 함께 논의하는 기본사회의 미래 2026 기본사회 국제포럼 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794112&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "산림청",
+    "entities": [
+      "국립산림과학원",
+      "산림약용자원연구소"
+    ],
+    "item_id": "korea-kr-156794118",
+    "posted_at_iso": "2026-12-16T14:00:41.622924+00:00",
+    "priority": "하",
+    "reason": "연구기관 개소 10주년 심포지엄으로 또래와 이어지는 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "숲에서 찾은 약용자원 10년, 산림그린바이오의 미래를 그리다 - 국립산림과학원, 산림약용자원연구소 개소 10주년 심포지엄 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794118&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "에스케이브로드밴드"
+    ],
+    "item_id": "korea-kr-156794108",
+    "posted_at_iso": "2026-12-16T14:00:41.622933+00:00",
+    "priority": "하",
+    "reason": "통신사업자 법인분할 허가로 방송언론 사안이 아니며 청소년과 무관한 기업 구조 변경이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "에스케이브로드밴드㈜ 법인 분할 변경허가 의결",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794108&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156794098",
+    "posted_at_iso": "2026-12-16T14:00:41.622943+00:00",
+    "priority": "하",
+    "reason": "청년 세션이 포함되어 있으나 대상이 대학생·청년층 성인으로 중학생과는 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "외교부, 청년과 지역을 잇는 지방민생외교의 새로운 가능성 모색",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "농림축산식품부",
+    "entities": [],
+    "item_id": "korea-kr-156794110",
+    "posted_at_iso": "2026-12-16T14:00:41.622955+00:00",
+    "priority": "하",
+    "reason": "청년농업인·자문단 위촉은 대상이 성인 청년이라 중학생 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "제4기 농림축산식품부 2030청년자문단 위촉 및 청년농업인 우수사례 시상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794110&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "산림청",
+    "entities": [
+      "충주국유림관리소"
+    ],
+    "item_id": "korea-kr-156794120",
+    "posted_at_iso": "2026-12-16T14:00:41.622965+00:00",
+    "priority": "하",
+    "reason": "취약계층 땔감 나눔 행사로 청소년의 권리·관심사와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "충주국유림관리소, 사랑의 땔감 나누기 행사 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794120&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-16",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "한국방송공사"
+    ],
+    "item_id": "korea-kr-156794104",
+    "posted_at_iso": "2026-12-16T14:00:41.622975+00:00",
+    "priority": "하",
+    "reason": "공영방송 감사 임명 인사로 절차성 사안이며 내용상 알맹이가 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "한국방송공사 감사 임명",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794104&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-16&endDate=2026-12-16&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
