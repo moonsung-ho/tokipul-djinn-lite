@@ -88919,5 +88919,25 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794319&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-17&endDate=2026-12-17&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-17",
+    "dept": "외교부",
+    "entities": [
+      "외교부",
+      "조정식"
+    ],
+    "item_id": "korea-kr-156794328",
+    "posted_at_iso": "2026-12-17T20:59:54.214268+00:00",
+    "priority": "하",
+    "reason": "국책연구기관의 외교안보 학술회의로 청소년의 일상이나 관심사와 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "외교안보 4개 국책연구기관 \"'대체불가 대한민국' 위한 국가안보전략 좌표 제시\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794328&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
