@@ -89300,5 +89300,326 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794385&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "농촌진흥청",
+    "entities": [
+      "농촌진흥청"
+    ],
+    "item_id": "korea-kr-156794451",
+    "posted_at_iso": "2026-12-18T04:24:44.321691+00:00",
+    "priority": "하",
+    "reason": "농산물 수출 신선도 기술로 또래와 연결고리가 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "'신품종 과일' 맞춤 '신선도 유지 관리 기술'로 수출길 넓혀",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794451&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "국가데이터처",
+    "entities": [
+      "국가데이터처"
+    ],
+    "item_id": "korea-kr-156794439",
+    "posted_at_iso": "2026-12-18T04:24:44.321739+00:00",
+    "priority": "하",
+    "reason": "소비자물가지수 산출 방식 개편은 행정 실무적 통계 사안이라 사회의 모습을 보여주지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가데이터처)",
+    "title": "2025년 기준 소비자물가지수 개편결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794439&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "방송미디어통신위원회"
+    ],
+    "item_id": "korea-kr-156794425",
+    "posted_at_iso": "2026-12-18T04:24:44.321749+00:00",
+    "priority": "하",
+    "reason": "방송대상 무료 시청 안내는 단순 홍보성 공고로 실제 처분이 아니다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "2026 방송대상 수상작, 무료로 시청하세요",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794425&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "지식재산처",
+    "entities": [
+      "지식재산처"
+    ],
+    "item_id": "korea-kr-156794434",
+    "posted_at_iso": "2026-12-18T04:24:44.321756+00:00",
+    "priority": "하",
+    "reason": "국가인증상표 제품 출시는 산업 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(지식재산처)",
+    "title": "K-상표 국가인증상표(K-상표) 1호 제품 나온다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794434&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부",
+      "홍지선"
+    ],
+    "item_id": "korea-kr-156794448",
+    "posted_at_iso": "2026-12-18T04:24:44.321801+00:00",
+    "priority": "하",
+    "reason": "장관 동정성 인사 기사로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "[장관동정] 홍지선 장관, 청렴도 평가 결과  \"엄중히 받아들인다\"… 특별 간담회 주재",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794448&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "공정거래위원회",
+    "entities": [
+      "공정거래위원회",
+      "주한미국상공회의소"
+    ],
+    "item_id": "korea-kr-156794435",
+    "posted_at_iso": "2026-12-18T04:24:44.321816+00:00",
+    "priority": "하",
+    "reason": "공정거래위원장과 경제단체 간담회는 성인 경제 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(공정거래위원회)",
+    "title": "공정거래위원장, 주한미국상공회의소(AMCHAM) 특별 간담회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794435&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "행정안전부",
+    "entities": [],
+    "item_id": "korea-kr-156794441",
+    "posted_at_iso": "2026-12-18T04:24:44.321827+00:00",
+    "priority": "하",
+    "reason": "공무원 포상 행사로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "공직사회 숨은 영웅들, 한자리에 모인다 「2026년 대한민국 우수공무원 포상식」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794441&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부"
+    ],
+    "item_id": "korea-kr-156794444",
+    "posted_at_iso": "2026-12-18T04:24:44.321837+00:00",
+    "priority": "하",
+    "reason": "AI 산업 행사로 대상이 업계 종사자이며 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "과기정통부, 「에이전틱 AI 커넥트 2026」 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794444&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "질병관리청",
+    "entities": [
+      "질병관리청"
+    ],
+    "item_id": "korea-kr-156794424",
+    "posted_at_iso": "2026-12-18T04:24:44.321860+00:00",
+    "priority": "하",
+    "reason": "결핵 치료 성과는 성인 환자 중심 의료 통계로 또래와 직접 관련이 적다",
+    "slack_skipped": true,
+    "source": "정책브리핑(질병관리청)",
+    "title": "다제내성결핵 치료 기간은 절반 이하로, 치료 중단율은 3분의 1 수준으로 감소(12.18.금)",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794424&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "농촌진흥청",
+    "entities": [
+      "농촌진흥청"
+    ],
+    "item_id": "korea-kr-156794449",
+    "posted_at_iso": "2026-12-18T04:24:44.321871+00:00",
+    "priority": "하",
+    "reason": "농업용 로봇 기술 개발로 또래 생활과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농촌진흥청)",
+    "title": "로봇 스스로 이동하며 촬영 '토마토' 수확과 출하 의사결정 돕는다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794449&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156794446",
+    "posted_at_iso": "2026-12-18T04:24:44.321882+00:00",
+    "priority": "하",
+    "reason": "정기 점검회의 개최 소식으로 실제 처분이나 구체 사건 없이 절차성에 그친다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "미국 내 아시아계 대상 범죄 관련본부-공관 합동 상황점검회의 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794446&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "",
+    "entities": [],
+    "item_id": "sen-notice-20261218094053492",
+    "posted_at_iso": "2026-12-18T04:24:44.321893+00:00",
+    "priority": "하",
+    "reason": "대상이 유치원 학부모이며 중학생 또래와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "유치원 기본교육비 지원 관련 학부모 참여자 모집 안내",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261218094053492",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부"
+    ],
+    "item_id": "korea-kr-156794437",
+    "posted_at_iso": "2026-12-18T04:24:44.321905+00:00",
+    "priority": "하",
+    "reason": "지자체 행정 AI 활용과 주민총회 참여는 성인 대상 행정 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "인공지능 학습을 통해 지자체의 재난·안전 역량을 높이고, 도시정비사업 등 주민총회에 온라인으로 참여한다.",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794437&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "방송미디어통신위원회"
+    ],
+    "item_id": "korea-kr-156794420",
+    "posted_at_iso": "2026-12-18T04:24:44.321916+00:00",
+    "priority": "하",
+    "reason": "미디어 인재양성 사업은 업계 종사자 대상으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "인공지능·디지털인재 양성으로 미디어의 미래를 밝힌다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794420&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156794423",
+    "posted_at_iso": "2026-12-18T04:24:44.321928+00:00",
+    "priority": "하",
+    "reason": "청년 일경험 사업은 대학생 이상 청년 대상이라 중학생과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "청년이 원하는 일경험 민·관이 함께 늘려간다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794423&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "지식재산처",
+    "entities": [
+      "지식재산처"
+    ],
+    "item_id": "korea-kr-156794447",
+    "posted_at_iso": "2026-12-18T04:24:44.321939+00:00",
+    "priority": "하",
+    "reason": "특허검색 AI 서비스는 성인 산업 대상 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(지식재산처)",
+    "title": "특허검색의 새로운 시대, 이제 인공지능(AI)에게 물어보세요",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794447&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-18",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156794436",
+    "posted_at_iso": "2026-12-18T04:24:44.321951+00:00",
+    "priority": "하",
+    "reason": "고용허가제 시상식은 외국인 노동자·성인 고용 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "함께 만드는 '상생일터' 고용허가제 우수사례 시상식 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794436&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-18&endDate=2026-12-18&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
