@@ -90652,5 +90652,313 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794575&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-20&endDate=2026-12-20&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "문화체육관광부",
+    "entities": [
+      "문화체육관광부",
+      "광화문"
+    ],
+    "item_id": "korea-kr-156794619",
+    "posted_at_iso": "2026-12-21T00:14:46.857867+00:00",
+    "priority": "하",
+    "reason": "광화문 공간 재구성에 대한 국민 의견수렴으로 일반 시민 대상이며 또래 특화 내용이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "\"광화문 공간, 여러분의 생각을 듣고 싶습니다\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794619&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부"
+    ],
+    "item_id": "korea-kr-156794631",
+    "posted_at_iso": "2026-12-21T00:14:46.857893+00:00",
+    "priority": "하",
+    "reason": "기업 대상 풍력 경쟁입찰 공고로 산업 실무 자료이며 또래와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "2026년 하반기 육상풍력 경쟁입찰 공고",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794631&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청"
+    ],
+    "item_id": "korea-kr-156794623",
+    "posted_at_iso": "2026-12-21T00:14:46.857926+00:00",
+    "priority": "하",
+    "reason": "방산 수출 홍보성 자료로 또래와 이어지는 지점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "K-방산 혁신의 도약은 계속된다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794623&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156794624",
+    "posted_at_iso": "2026-12-21T00:14:46.857934+00:00",
+    "priority": "하",
+    "reason": "바이오의약품 공동심사 제도 개선으로 대상이 제약업계이며 학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "[보도참고] 식약처, 바이오의약품 공동심사 'OPEN' 활성화 나선다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794624&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청",
+      "개인전장가시화체계"
+    ],
+    "item_id": "korea-kr-156794629",
+    "posted_at_iso": "2026-12-21T00:14:46.857942+00:00",
+    "priority": "하",
+    "reason": "군사 장비 양산 착수로 또래와 연결되지 않는 방위산업 실무 자료다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "개인전장가시화체계 양산 본격 착수",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794629&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부"
+    ],
+    "item_id": "korea-kr-156794616",
+    "posted_at_iso": "2026-12-21T00:14:46.857949+00:00",
+    "priority": "하",
+    "reason": "공간정보산업 매출 통계로 산업 실무 지표이며 또래의 일상과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "공간정보산업, 데이터·SW 날개 달고 '내실 성장'",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794616&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "방위사업청",
+    "entities": [
+      "국방과학연구소",
+      "천검"
+    ],
+    "item_id": "korea-kr-156794630",
+    "posted_at_iso": "2026-12-21T00:14:46.857955+00:00",
+    "priority": "하",
+    "reason": "국방 무기체계 연구개발 성과로 또래의 일상이나 관심사와 직접 이어지지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "국방과학연구소가 개발한 '천검',  2026년 국가연구개발 최우수 성과로 선정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794630&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청",
+      "국방반도체 발전포럼"
+    ],
+    "item_id": "korea-kr-156794620",
+    "posted_at_iso": "2026-12-21T00:14:46.857981+00:00",
+    "priority": "하",
+    "reason": "국방반도체 발전포럼 개최 소식으로 산업계 대상 행사이며 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "대한민국 반도체 기술을 첨단국방으로, 2026 국방반도체 발전포럼 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794620&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청",
+      "룬샷 경진대회"
+    ],
+    "item_id": "korea-kr-156794621",
+    "posted_at_iso": "2026-12-21T00:14:46.858018+00:00",
+    "priority": "하",
+    "reason": "국방 연구과제 경진대회 결과로 민간 연구자 대상이며 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "민간 혁신 기술로 국방 난제 해결한다... 룬샷 경진대회 최우수 연구과제 선정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794621&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청"
+    ],
+    "item_id": "korea-kr-156794622",
+    "posted_at_iso": "2026-12-21T00:14:46.858025+00:00",
+    "priority": "하",
+    "reason": "방산 수출 경쟁력 강화 홍보자료로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "방산수출 경쟁력 강화와 국방과학기술 발전의 선순환 기반 마련",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794622&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부"
+    ],
+    "item_id": "korea-kr-156794617",
+    "posted_at_iso": "2026-12-21T00:14:46.858032+00:00",
+    "priority": "하",
+    "reason": "순환경제 규제특례 참여기업 모집으로 대상이 기업이며 또래와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "버려지는 플라스틱을 고품질 원료로… 순환경제 규제특례 참여기업 모집",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794617&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청"
+    ],
+    "item_id": "korea-kr-156794625",
+    "posted_at_iso": "2026-12-21T00:14:46.858037+00:00",
+    "priority": "하",
+    "reason": "군 화생방 장비 전력화 완료로 또래의 관심사나 권리와 무관한 방위산업 자료다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "신형 차량형 화생방정찰차 전력화 완료... 우리 군 화생방 대응능력 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794625&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "행정안전부",
+    "entities": [
+      "정부종합청사",
+      "대전청사관리소"
+    ],
+    "item_id": "korea-kr-156794637",
+    "posted_at_iso": "2026-12-21T00:14:46.858043+00:00",
+    "priority": "하",
+    "reason": "개인 인사 미담 보도자료로 제도나 또래 관심사와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "정부종합청사 최초 여성 청원경찰 '대장' 탄생 1991년생 세 아이 엄마의 저력",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794637&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부"
+    ],
+    "item_id": "korea-kr-156794618",
+    "posted_at_iso": "2026-12-21T00:14:46.858050+00:00",
+    "priority": "하",
+    "reason": "부처 직원의 내부 체험 행사로 또래와 전혀 관련이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "중기부 직원들, 자율주행체험(FSD) 이어 AI안경 직접 써 본다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794618&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "행정안전부",
+    "entities": [
+      "노근리거창사건등처리과"
+    ],
+    "item_id": "korea-kr-156794635",
+    "posted_at_iso": "2026-12-21T00:14:46.858056+00:00",
+    "priority": "하",
+    "reason": "과거사 위령시설 착공으로 의미는 있으나 또래의 일상이나 직접 관심사로 이어지는 단서가 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "한국전쟁 전후 민간인 희생자 전국단위 위령시설 착공",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794635&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "행정안전부",
+    "entities": [],
+    "item_id": "korea-kr-156794633",
+    "posted_at_iso": "2026-12-21T00:14:46.858063+00:00",
+    "priority": "하",
+    "reason": "청년 인턴 채용 공고로 대상이 성인 구직자이며 중학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "행안부, 2027년 제1기 청년인턴  147명 채용… 역대 기수 중 최대 규모",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794633&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
