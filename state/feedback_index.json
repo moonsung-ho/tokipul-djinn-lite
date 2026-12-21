@@ -90960,5 +90960,309 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794633&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "국가데이터처",
+    "entities": [
+      "국가데이터처"
+    ],
+    "item_id": "korea-kr-156794709",
+    "posted_at_iso": "2026-12-21T04:31:40.549693+00:00",
+    "priority": "하",
+    "reason": "청년층(취업 이후) 노동시장 이행 분석으로 중학생과는 거리가 멀다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가데이터처)",
+    "title": "2017~2024년 소득이동통계 청년층 노동시장 이행기 분석 결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794709&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [
+      "법무부"
+    ],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "국가데이터처",
+    "entities": [
+      "국가데이터처",
+      "법무부"
+    ],
+    "item_id": "korea-kr-156794708",
+    "posted_at_iso": "2026-12-21T04:31:40.549730+00:00",
+    "priority": "하",
+    "reason": "성인 이민자의 체류·고용 실태 조사로 중학생과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가데이터처)",
+    "title": "2026년 이민자체류실태및고용조사 결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794708&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156794702",
+    "posted_at_iso": "2026-12-21T04:31:40.549738+00:00",
+    "priority": "하",
+    "reason": "저축은행·카드사와 연계한 성인 위기가구 발굴 정책으로 청소년과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "2027년부터 약 100개 저축은행, 카드·캐피탈사 복지 위기가구 발굴 함께 나선다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794702&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "개인정보보호위원회",
+    "entities": [
+      "개인정보보호위원회"
+    ],
+    "item_id": "korea-kr-156794705",
+    "posted_at_iso": "2026-12-21T04:31:40.549743+00:00",
+    "priority": "하",
+    "reason": "부처 개인정보보호책임자 간 내부 대응 강화 회의로 학생과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(개인정보보호위원회)",
+    "title": "개인정보위, 각 부처 개인정보보호책임자(CPO)들과 공공부문 개인정보 유출 대응 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794705&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "행정안전부",
+    "entities": [],
+    "item_id": "korea-kr-156794714",
+    "posted_at_iso": "2026-12-21T04:31:40.549771+00:00",
+    "priority": "하",
+    "reason": "공무원의 AI 활용 지방행정 혁신 사례로 학생과 무관한 행정 실무 자료다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "공무원이 인공지능(AI)으로 직접 만드는 혁신, 지방행정에 뿌리내린다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794714&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "산업통상부",
+    "entities": [
+      "산업통상부",
+      "공주"
+    ],
+    "item_id": "korea-kr-156794691",
+    "posted_at_iso": "2026-12-21T04:31:40.549777+00:00",
+    "priority": "하",
+    "reason": "공주 밤 농가 방문 및 FTA 의견청취로 농업·통상 분야 성인 대상 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "공주 밤 농가 방문, FTA 추진 관련 의견 청취한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794691&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "문화체육관광부",
+    "entities": [
+      "문화체육관광부",
+      "국립현대미술관",
+      "강유정"
+    ],
+    "item_id": "korea-kr-156794689",
+    "posted_at_iso": "2026-12-21T04:31:40.549784+00:00",
+    "priority": "하",
+    "reason": "장관의 미술관 방문 홍보성 기사로 학생과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "관람객 400만 명 돌파한 국립현대미술관 찾은 강유정 장관, \"국민 일상을 예술로 풍요롭게 만드는 데 더 큰 역할 해주길\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794689&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "산림청",
+    "entities": [
+      "산림청",
+      "국립수목원"
+    ],
+    "item_id": "korea-kr-156794694",
+    "posted_at_iso": "2026-12-21T04:31:40.549791+00:00",
+    "priority": "하",
+    "reason": "특정 식물 소개 콘텐츠로 또래의 시의성 있는 관심사와 거리가 멀다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "국립수목원 '우리의 정원식물', 12월은 겨울 정원에 맺힌 검은 진주, '섬쥐똥나무'",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794694&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156794711",
+    "posted_at_iso": "2026-12-21T04:31:40.549798+00:00",
+    "priority": "하",
+    "reason": "대학생 취업 지원 사업으로 대상이 대학생이라 중학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "대학생 6만 명의 첫 경력을 지원합니다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794711&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "행정안전부",
+    "entities": [],
+    "item_id": "korea-kr-156794718",
+    "posted_at_iso": "2026-12-21T04:31:40.549804+00:00",
+    "priority": "하",
+    "reason": "QR코드 기반 공공서비스 안내로 구체적 내용 없이 일반 행정 홍보에 가깝다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "민원 신청부터 식품정보 확인까지, QR코드로 더 가까워진 공공서비스",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794718&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "산업통상부",
+    "entities": [
+      "산업통상부"
+    ],
+    "item_id": "korea-kr-156794692",
+    "posted_at_iso": "2026-12-21T04:31:40.549811+00:00",
+    "priority": "하",
+    "reason": "K-굿즈 수출 확대 정책으로 성인 산업·통상 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "산업부·국표원, K-굿즈 수출 영토 넓힌다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794692&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "감사원",
+    "entities": [
+      "감사원",
+      "완도군"
+    ],
+    "item_id": "korea-kr-156794701",
+    "posted_at_iso": "2026-12-21T04:31:40.549817+00:00",
+    "priority": "하",
+    "reason": "완도군 기관 정기감사로 구체 내용이 없고 학생과 무관한 지방행정 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(감사원)",
+    "title": "완도군 기관정기감사",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794701&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156794712",
+    "posted_at_iso": "2026-12-21T04:31:40.549826+00:00",
+    "priority": "하",
+    "reason": "대학생 대상 인공지능 교육 성과공유회로 중학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "전공의 경계를 넘어 인공지능을 배우다, 2026년 대학 인공지능 기본교육 성과공유회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794712&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "행정안전부",
+    "entities": [
+      "주민복지서비스지원협의회"
+    ],
+    "item_id": "korea-kr-156794716",
+    "posted_at_iso": "2026-12-21T04:31:40.549834+00:00",
+    "priority": "하",
+    "reason": "주민자치·돌봄 협의체 출범으로 대상이 지역 주민 전반이며 청소년 특정 내용이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "주민자치 활성화, 통합돌봄 안착과 위기가구 발굴 지원을 위한 '주민복지서비스지원협의회'가 출범한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794716&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부"
+    ],
+    "item_id": "korea-kr-156794706",
+    "posted_at_iso": "2026-12-21T04:31:40.549840+00:00",
+    "priority": "하",
+    "reason": "지방정부 대상 탄소중립 시상식으로 단순 홍보성이며 학생과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "탄소중립·환경관리 우수 지방정부 6곳 시상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794706&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "공정거래위원회",
+    "entities": [
+      "공정거래위원회"
+    ],
+    "item_id": "korea-kr-156794699",
+    "posted_at_iso": "2026-12-21T04:31:40.549845+00:00",
+    "priority": "하",
+    "reason": "상조업체 등 선불식 할부거래업자 제재로 성인 소비자 대상 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(공정거래위원회)",
+    "title": "해약환급금 미지급 선불식 할부거래업자 제재",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794699&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
