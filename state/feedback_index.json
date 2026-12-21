@@ -91819,5 +91819,252 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794769&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "문화체육관광부",
+    "entities": [
+      "문화체육관광부"
+    ],
+    "item_id": "korea-kr-156794829",
+    "posted_at_iso": "2026-12-21T23:30:40.814851+00:00",
+    "priority": "하",
+    "reason": "지자체의 국제대회 유치 지원으로 지역경제·관광 사안이며 학생과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "'27년, 11개 시도의 23개 국제대회 개최 지원, 지역·관광 경제 도약 이끈다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794829&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "문화체육관광부",
+    "entities": [
+      "문화체육관광부",
+      "재외한국문화원"
+    ],
+    "item_id": "korea-kr-156794828",
+    "posted_at_iso": "2026-12-21T23:30:40.814875+00:00",
+    "priority": "하",
+    "reason": "재외한국문화원장 회의로 케이컬처 수출 지원 논의이며 청소년 당사자성이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "'케이-컬처' 확산과 수출 지원 전초기지로서의  재외한국문화원의 역할 논의",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794828&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "질병관리청",
+    "entities": [
+      "질병관리청"
+    ],
+    "item_id": "korea-kr-156794814",
+    "posted_at_iso": "2026-12-21T23:30:40.814882+00:00",
+    "priority": "하",
+    "reason": "감염병 위기대응 기술개발 추진전략 수립은 중장기 연구개발 계획으로 구체적 사건성이 없어 당장 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(질병관리청)",
+    "title": "[12.22.화.석간] 제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031) 수립",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794814&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156794819",
+    "posted_at_iso": "2026-12-21T23:30:40.814915+00:00",
+    "priority": "하",
+    "reason": "혈당측정기 리콜은 당뇨 환자 대상 안전 공지로 청소년 당사자성이 낮다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "[보도참고] 개인용혈당측정시스템 부적합 제품 회수",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794819&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [
+      "법무부"
+    ],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청",
+      "캄보디아"
+    ],
+    "item_id": "korea-kr-156794827",
+    "posted_at_iso": "2026-12-21T23:30:40.814921+00:00",
+    "priority": "하",
+    "reason": "성인 범죄자 국제 송환 작전으로 청소년의 권리나 일상과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "「초국가범죄 30일 섬멸 작전」 캄보디아 단체송환 포함 역대 최대 146명 송환",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794827&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156794818",
+    "posted_at_iso": "2026-12-21T23:30:40.814929+00:00",
+    "priority": "하",
+    "reason": "2030청년자문단은 대학생 이상 청년 대상으로 중학생과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "교육부 2030청년자문단 성과공유회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794818&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부"
+    ],
+    "item_id": "korea-kr-156794816",
+    "posted_at_iso": "2026-12-21T23:30:40.814935+00:00",
+    "priority": "하",
+    "reason": "녹조 현장 기술지원은 전문 환경기술 실무로 또래와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "녹조, 근원부터 잡는다… 찾아가는 현장 기술지원 본격 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794816&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156794817",
+    "posted_at_iso": "2026-12-21T23:30:40.814940+00:00",
+    "priority": "하",
+    "reason": "대한민국 인재상은 청년(대학생 이상) 대상 시상으로 중학생 당사자성이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "대한민국의 미래를 이끌 청년 인재, 2026년 대한민국 인재상 수여",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794817&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "소방청",
+    "entities": [
+      "소방청"
+    ],
+    "item_id": "korea-kr-156794822",
+    "posted_at_iso": "2026-12-21T23:30:40.814947+00:00",
+    "priority": "하",
+    "reason": "겨울철 화재취약시설 관리로 일반적 행정 사안이며 학생과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(소방청)",
+    "title": "소방청, 겨울철 화재취약시설 집중 안전관리… 국민 생활 속 화재안전 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794822&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156794820",
+    "posted_at_iso": "2026-12-21T23:30:40.814953+00:00",
+    "priority": "하",
+    "reason": "기관 자체 봉사활동으로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "식약처, 사랑의 연탄 나눔 자원봉사 실시",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794820&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156794824",
+    "posted_at_iso": "2026-12-21T23:30:40.814959+00:00",
+    "priority": "하",
+    "reason": "화장품 안전성 평가 규제 완화로 산업 경쟁력 사안이며 학생 당사자성이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "식약처, 화장품 안전성 평가 부담은 낮추고, 글로벌 경쟁력 높였다!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794824&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부"
+    ],
+    "item_id": "korea-kr-156794815",
+    "posted_at_iso": "2026-12-21T23:30:40.814965+00:00",
+    "priority": "하",
+    "reason": "항공업계 종사자 대상 안전 다짐대회로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794815&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156794825",
+    "posted_at_iso": "2026-12-21T23:30:40.814970+00:00",
+    "priority": "하",
+    "reason": "화장품 업계 대상 사칭 공문 주의 안내로 청소년과 무관한 업계 실무 공지다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "화장품 업계 대상 식약처 사칭 위조 공문 주의 당부",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794825&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
