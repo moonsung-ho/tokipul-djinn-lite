@@ -91464,5 +91464,360 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794739&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-21&endDate=2026-12-21&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "국방부",
+    "entities": [
+      "국방부"
+    ],
+    "item_id": "korea-kr-156794750",
+    "posted_at_iso": "2026-12-21T16:40:24.116063+00:00",
+    "priority": "하",
+    "reason": "선택적 모병제는 병역 대상 청년을 위한 제도로 중학생과는 아직 거리가 멀다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "\"선택적 모병제\"로 청년들의 병역 선택권 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794750&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부"
+    ],
+    "item_id": "korea-kr-156794771",
+    "posted_at_iso": "2026-12-21T16:40:24.116086+00:00",
+    "priority": "하",
+    "reason": "중기부 직원 자녀 대상 한정 행사로 일반 청소년이 참여할 수 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "\"오늘은 나도 중기부 공무원!\" 엄마·아빠 일터로 떠나는 설레는 크리스마스 첫 출근",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794771&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "고용노동부",
+    "entities": [],
+    "item_id": "korea-kr-156794812",
+    "posted_at_iso": "2026-12-21T16:40:24.116095+00:00",
+    "priority": "하",
+    "reason": "고용복지센터 운영 소식으로 성인 구직자 대상이라 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "(참고)고용복지+센터, 사람과 산업을 잇고일자리 기회를 넓힌다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794812&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "산업통상부",
+    "entities": [
+      "충남"
+    ],
+    "item_id": "korea-kr-156794759",
+    "posted_at_iso": "2026-12-21T16:40:24.116101+00:00",
+    "priority": "하",
+    "reason": "경제자유구역 신규지정은 산업·투자 정책으로 청소년과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "5극3특 중부권 성장엔진의 거점  충남 경제자유구역 신규지정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794759&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "기획예산처",
+    "entities": [
+      "기획예산처"
+    ],
+    "item_id": "korea-kr-156794764",
+    "posted_at_iso": "2026-12-21T16:40:24.116108+00:00",
+    "priority": "하",
+    "reason": "기획예산처와 연구회의 공동세미나로 전문가·연구자 대상 행사다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기획예산처)",
+    "title": "「기획예산처-경제・인문사회연구회 공동세미나」개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794764&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156794777",
+    "posted_at_iso": "2026-12-21T16:40:24.116141+00:00",
+    "priority": "하",
+    "reason": "여성평화구상 자문위원회는 외교 정책 자문 기구 구성으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "「여성과 함께하는 평화 구상」 제2기 자문위원회 회의 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794777&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "통일부",
+    "entities": [
+      "통일부"
+    ],
+    "item_id": "korea-kr-156794763",
+    "posted_at_iso": "2026-12-21T16:40:24.116147+00:00",
+    "priority": "하",
+    "reason": "통일부 과장급 인사발령으로 기관 내부 인사 사안이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(통일부)",
+    "title": "과장급 인사발령(2026.12.21.자)",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794763&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "관세청",
+    "entities": [
+      "관세청"
+    ],
+    "item_id": "korea-kr-156794752",
+    "posted_at_iso": "2026-12-21T16:40:24.116166+00:00",
+    "priority": "하",
+    "reason": "두모진해관 역사 재조명은 학술세미나로 또래 일상과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(관세청)",
+    "title": "관세청, 근대 세관의 뿌리 '두모진해관' 역사적 가치 재조명",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794752&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "기본사회위원회",
+    "entities": [
+      "기본사회위원회"
+    ],
+    "item_id": "korea-kr-156794760",
+    "posted_at_iso": "2026-12-21T16:40:24.116172+00:00",
+    "priority": "하",
+    "reason": "주거·의료·돌봄 연계 모델 방문은 성인·노인 복지 사안으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기본사회위원회)",
+    "title": "기본사회위원회, 주거·의료·돌봄 연계된 전남광주통합특별시 '중간집-선운' 방문",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794760&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "농림축산식품부",
+    "entities": [],
+    "item_id": "korea-kr-156794762",
+    "posted_at_iso": "2026-12-21T16:40:24.116179+00:00",
+    "priority": "하",
+    "reason": "농지 특별조치법은 임차농업인 보호를 위한 성인 대상 농업 정책이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "농지 특별조치법 법사위 통과.. 관행적 위반 제재 한시적 중지, 임차농업인 보호 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794762&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "농림축산식품부",
+    "entities": [],
+    "item_id": "korea-kr-156794772",
+    "posted_at_iso": "2026-12-21T16:40:24.116185+00:00",
+    "priority": "하",
+    "reason": "영농형태양광은 농촌소득 정책으로 성인 농업인 대상이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "농지는 지키고 농촌소득은 키우고! 영농형태양광 선도모델 첫 결실",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794772&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "고용노동부",
+    "entities": [],
+    "item_id": "korea-kr-156794753",
+    "posted_at_iso": "2026-12-21T16:40:24.116192+00:00",
+    "priority": "하",
+    "reason": "이달의 기능한국인 포상은 성인 숙련기술인을 대상으로 한다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "대한민국 숙련기술의 자부심 2026년 하반기 이달의 기능한국인 발표",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794753&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부"
+    ],
+    "item_id": "korea-kr-156794761",
+    "posted_at_iso": "2026-12-21T16:40:24.116204+00:00",
+    "priority": "하",
+    "reason": "우수과학자 포상은 성인 연구자 대상 시상으로 또래 성취와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "대한민국을 넘어 세계를 빛낸 우수과학자 포상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794761&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "새만금개발청",
+    "entities": [
+      "새만금개발청",
+      "문성요"
+    ],
+    "item_id": "korea-kr-156794765",
+    "posted_at_iso": "2026-12-21T16:40:24.116214+00:00",
+    "priority": "하",
+    "reason": "청장 동정자료로 지역기업 참여 확대 관련 행정 실무 소식이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(새만금개발청)",
+    "title": "문성요 청장, 새만금 지역기업 참여 확대 본격 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794765&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "외교부",
+    "entities": [
+      "반크"
+    ],
+    "item_id": "korea-kr-156794751",
+    "posted_at_iso": "2026-12-21T16:40:24.116222+00:00",
+    "priority": "하",
+    "reason": "반크 멘토링 간담회는 기존 서포터즈 기수 대상 행사로 중학생 대상이 아니다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "반크 디지털 메타버스 AI 외교관 초청 멘토링 간담회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794751&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "새만금개발청",
+    "entities": [
+      "새만금개발청"
+    ],
+    "item_id": "korea-kr-156794767",
+    "posted_at_iso": "2026-12-21T16:40:24.116232+00:00",
+    "priority": "하",
+    "reason": "새만금 AI 특화도시 실행전략은 산업·행정 사안으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(새만금개발청)",
+    "title": "새만금개발청, 「2026 새만금 AI(인공지능) 데이」 개최  '인공지능(AI) 특화 시범도시' 실행전략 모색",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794767&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "",
+    "entities": [
+      "LH",
+      "공항고등학교"
+    ],
+    "item_id": "sen-press-192865",
+    "posted_at_iso": "2026-12-21T16:40:24.116259+00:00",
+    "priority": "하",
+    "reason": "폐교·이전적지를 주택공급과 결합하는 부동산 정책으로 재학생의 일상 규칙과 직접 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "서울시교육청 보도자료",
+    "title": "서울시교육청, 학교용지 활용의 새 길 연다.. 서울형 주교복합 추진",
+    "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192865&step1=3&step2=1",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "산림청",
+    "entities": [
+      "중부지방산림청"
+    ],
+    "item_id": "korea-kr-156794776",
+    "posted_at_iso": "2026-12-21T16:40:24.116272+00:00",
+    "priority": "하",
+    "reason": "소나무재선충병 방제 현장점검은 산림 병해충 관리 실무로 또래와 이어지지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "중부지방산림청, 소나무재선충병 방제 현장점검",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794776&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-21",
+    "dept": "기획예산처",
+    "entities": [
+      "기획예산처"
+    ],
+    "item_id": "korea-kr-156794769",
+    "posted_at_iso": "2026-12-21T16:40:24.116279+00:00",
+    "priority": "하",
+    "reason": "교육재정을 포함하지만 행정 투명성 플랫폼 개통으로 학생의 일상 규칙과 직접 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기획예산처)",
+    "title": "중앙·지방·교육 재정정보를 한눈에,「모두의 재정」 개통",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794769&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
