@@ -92523,5 +92523,370 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794934&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "노사협력담당관",
+    "entities": [
+      "노사협력담당관"
+    ],
+    "item_id": "sen-notice-20261222154826979",
+    "posted_at_iso": "2026-12-22T13:30:32.898397+00:00",
+    "priority": "하",
+    "reason": "학부모회직원 호봉제 명예퇴직 시행계획으로 학생과 무관한 내부 인사 행정이다",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "2027년 구 학부모회직원(호봉제) 명예퇴직 시행계획 공고",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261222154826979",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "국무조정실",
+    "entities": [
+      "국무조정실"
+    ],
+    "item_id": "korea-kr-156795007",
+    "posted_at_iso": "2026-12-22T13:30:32.898422+00:00",
+    "priority": "하",
+    "reason": "부동산 불법행위 대응협의회는 성인 부동산 시장 대상 행정이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 제25차 부동산 불법행위 대응협의회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795007&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "개인정보보호위원회",
+    "entities": [
+      "개인정보보호위원회"
+    ],
+    "item_id": "korea-kr-156795018",
+    "posted_at_iso": "2026-12-22T13:30:32.898429+00:00",
+    "priority": "하",
+    "reason": "가명정보 활용 우수사례 공유는 공공데이터 실무자 대상 행사다",
+    "slack_skipped": true,
+    "source": "정책브리핑(개인정보보호위원회)",
+    "title": "개인정보위, 가명정보 우수사례를 공유하고 공공데이터 활용의 실무 길잡이를 제시한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795018&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "개인정보보호위원회",
+    "entities": [
+      "개인정보보호위원회"
+    ],
+    "item_id": "korea-kr-156795009",
+    "posted_at_iso": "2026-12-22T13:30:32.898436+00:00",
+    "priority": "하",
+    "reason": "CPO 대상 개인정보 유출 대응체계 강화는 기업·기관 실무자 대상이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(개인정보보호위원회)",
+    "title": "개인정보위, 공공·민간 CPO와 함께 개인정보 유출 대응체계 강화 나선다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795009&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "방위사업청",
+    "entities": [
+      "방위사업청"
+    ],
+    "item_id": "korea-kr-156795005",
+    "posted_at_iso": "2026-12-22T13:30:32.898444+00:00",
+    "priority": "하",
+    "reason": "공군 전술체계 성능개량 착수는 군사 조달 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(방위사업청)",
+    "title": "공군전술C4I체계(AFCCS)  경미한 성능개량사업 착수",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795005&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "보건복지부",
+    "entities": [
+      "국가생명윤리심의위"
+    ],
+    "item_id": "korea-kr-156795029",
+    "posted_at_iso": "2026-12-22T13:30:32.898481+00:00",
+    "priority": "하",
+    "reason": "생애 말 의료·돌봄 계획으로 대상이 성인·고령 환자에 국한된다",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "국가생명윤리심의위, 환자가 의료진과 미리 생애 말 의료·돌봄 계획하는 사전돌봄계획 권고",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795029&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156795028",
+    "posted_at_iso": "2026-12-22T13:30:32.898488+00:00",
+    "priority": "하",
+    "reason": "유망기술 선정은 전문 연구기관 대상 행정 자료로 또래 관심사로 이어지지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "난치질환 치료제 개발부터 AI기반 맞춤형 의료까지 국민 건강 증진 위한 '대표유망기술' 30개 선정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795028&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "농림축산식품부",
+    "entities": [
+      "농림축산식품부"
+    ],
+    "item_id": "korea-kr-156795017",
+    "posted_at_iso": "2026-12-22T13:30:32.898507+00:00",
+    "priority": "하",
+    "reason": "도매법인과 출하자 지원 논의는 유통업계 실무 간담회로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "농식품부 차관, 도매법인과 출하자 지원 등 공익적 역할 확대 방안 논의",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795017&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156795022",
+    "posted_at_iso": "2026-12-22T13:30:32.898513+00:00",
+    "priority": "하",
+    "reason": "일자리·서민금융·주거 프로젝트는 성인 대상 민생 정책으로 또래와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "민생대전환의 첫 걸음  일자리-서민금융-주거의 「3대 민생 프로젝트」 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795022&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "",
+    "entities": [],
+    "item_id": "sen-press-192869",
+    "posted_at_iso": "2026-12-22T13:30:32.898518+00:00",
+    "priority": "하",
+    "reason": "유치원·어린이집 그림책 놀이 지원으로 대상이 영유아라 중학생 독자와 무관하다",
+    "slack_skipped": true,
+    "source": "서울시교육청 보도자료",
+    "title": "서울시교육청, 2027년 유치원어린이집  그림책 놀이 지원 확대",
+    "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192869&step1=3&step2=1",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156795012",
+    "posted_at_iso": "2026-12-22T13:30:32.898524+00:00",
+    "priority": "하",
+    "reason": "식의약 정책 현장 체험 대상이 청년으로 중학생과는 거리가 있다",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "식약처, 청년들과 식의약 정책 현장 경험하고 의견 나눈다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795012&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부",
+      "고용24"
+    ],
+    "item_id": "korea-kr-156795010",
+    "posted_at_iso": "2026-12-22T13:30:32.898530+00:00",
+    "priority": "하",
+    "reason": "고용24 통합 서비스는 구직 성인·청년 대상 고용 행정으로 중학생과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "여러 부처에 흩어진 직업훈련·일경험·일자리,고용24에서 맞춤 추천부터 경력관리까지 한 번에!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795010&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "외교부",
+    "entities": [
+      "외교부"
+    ],
+    "item_id": "korea-kr-156795060",
+    "posted_at_iso": "2026-12-22T13:30:32.898536+00:00",
+    "priority": "하",
+    "reason": "해외여행 경보 조정으로 또래의 일상 규칙이나 주요 관심사와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "외교부, 2026년도 하반기 여행경보 정기 조정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795060&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "법무부",
+    "entities": [
+      "법무부"
+    ],
+    "item_id": "korea-kr-156795013",
+    "posted_at_iso": "2026-12-22T13:30:32.898544+00:00",
+    "priority": "하",
+    "reason": "외국인 계절근로자 관리체계 개선은 성인 외국인 노동자 대상 행정이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(법무부)",
+    "title": "외국인 계절근로자 관리체계를 한층 촘촘하게, 행정절차는 더 간편하게",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795013&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "농림축산식품부",
+    "entities": [
+      "농림축산식품부"
+    ],
+    "item_id": "korea-kr-156795023",
+    "posted_at_iso": "2026-12-22T13:30:32.898553+00:00",
+    "priority": "하",
+    "reason": "식품명인 지정은 성인 전문가 대상 행정으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "우리 전통식품의 맥을 잇는다! 농식품부, 대한민국식품명인 4명 신규 지정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795023&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부"
+    ],
+    "item_id": "korea-kr-156795006",
+    "posted_at_iso": "2026-12-22T13:30:32.898560+00:00",
+    "priority": "하",
+    "reason": "미래인재특별위원회 개최는 내용이 불분명한 절차성 회의 공고다",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "제26회 미래인재특별위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795006&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [
+      "경찰청"
+    ],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "해양경찰청",
+    "entities": [
+      "중대범죄수사청",
+      "경찰청",
+      "해양경찰청"
+    ],
+    "item_id": "korea-kr-156795026",
+    "posted_at_iso": "2026-12-22T13:30:32.898567+00:00",
+    "priority": "하",
+    "reason": "수사기관 간 협력 체계 구축으로 또래의 일상이나 관심사와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "중대범죄수사청·경찰청·해양경찰청, 상호 협력으로 중대범죄 대응 역량 높인다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795026&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "재정경제부",
+    "entities": [
+      "재정경제부"
+    ],
+    "item_id": "korea-kr-156795020",
+    "posted_at_iso": "2026-12-22T13:30:32.898577+00:00",
+    "priority": "하",
+    "reason": "채권 발행기관 협의체 회의는 금융 실무 사안으로 또래와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(재정경제부)",
+    "title": "채권 발행기관 협의체 제5차 회의 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795020&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "해양경찰청",
+    "entities": [
+      "해양경찰청",
+      "한국환경공단"
+    ],
+    "item_id": "korea-kr-156795025",
+    "posted_at_iso": "2026-12-22T13:30:32.898583+00:00",
+    "priority": "하",
+    "reason": "해양 폐기물 불법유통 근절 업무협약으로 구체적 처분이 아닌 기관 간 MOU에 그친다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양경찰청)",
+    "title": "해양경찰청-한국환경공단 해양 폐유･폐기물 불법 유통 근절 맞손",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795025&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
