@@ -92066,5 +92066,367 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794825&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156794941",
+    "posted_at_iso": "2026-12-22T05:31:05.878282+00:00",
+    "priority": "하",
+    "reason": "경찰관 개인 포상 소식으로 또래의 일상이나 사회적 관심사와 거리가 멀다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "1,200억 원대 사기조직 검거부터 화재 구조까지… 국민 안전 지킨 경찰관 8명,  대한민국 공무원상 수상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794941&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "국세청",
+    "entities": [
+      "국세청"
+    ],
+    "item_id": "korea-kr-156794937",
+    "posted_at_iso": "2026-12-22T05:31:05.878306+00:00",
+    "priority": "하",
+    "reason": "불성실 기부금단체·조세포탈범 명단 공개는 성인·기업 대상 행정조치로 학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국세청)",
+    "title": "2026년 불성실 기부금수령단체, 조세포탈범, 해외금융계좌 신고의무 위반자 및 세금계산서 발급의무 등 위반자 명단 공개",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794937&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "유아교육과",
+    "entities": [
+      "서울시교육청 유아교육과"
+    ],
+    "item_id": "sen-notice-20261222103506621",
+    "posted_at_iso": "2026-12-22T05:31:05.878317+00:00",
+    "priority": "하",
+    "reason": "유아교육과 내부 인사업무를 보조할 기간제근로자 채용 공고로 학생과 무관한 절차성 공고다.",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "2026학년도 유아교육과 인사업무지원 기간제근로자 채용 공고(1명)",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261222103506621",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156794924",
+    "posted_at_iso": "2026-12-22T05:31:05.878324+00:00",
+    "priority": "하",
+    "reason": "고등교육법 시행령 개정은 대학 대상 규정 변경으로 중학생과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "「고등교육법 시행령」 일부개정령안 국무회의 통과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794924&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "기획예산처",
+    "entities": [
+      "기획예산처"
+    ],
+    "item_id": "korea-kr-156794939",
+    "posted_at_iso": "2026-12-22T05:31:05.878331+00:00",
+    "priority": "하",
+    "reason": "재정사업 성과관리 기본계획은 행정 실무 절차로 또래와 연결고리가 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기획예산처)",
+    "title": "「제2차 재정사업 성과관리 기본계획('27~'31)」및「2027년 재정사업 성과관리 추진계획」확정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794939&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156794947",
+    "posted_at_iso": "2026-12-22T05:31:05.878337+00:00",
+    "priority": "하",
+    "reason": "고령화·기후위기 건강위험을 다루는 전문가 포럼으로 대상이 성인·정책 관계자에 한정된다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "고령화·기후위기 등으로 달라지는 건강위험, 한발 앞서 읽고 대비",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794947&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "연구개발특구진흥재단"
+    ],
+    "item_id": "korea-kr-156794944",
+    "posted_at_iso": "2026-12-22T05:31:05.878373+00:00",
+    "priority": "하",
+    "reason": "연구개발특구진흥재단 자회사의 기관 통폐합은 내부 조직개편으로 학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "과기정통부, 연구개발특구진흥재단자회사 기능 전문관리기관으로 통폐합 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794944&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "행정중심복합도시건설청",
+    "entities": [
+      "행정중심복합도시건설청"
+    ],
+    "item_id": "korea-kr-156794951",
+    "posted_at_iso": "2026-12-22T05:31:05.878382+00:00",
+    "priority": "하",
+    "reason": "세종 행복도시 국민제안 사업으로 지역 성인 주민 대상 행정 소식이라 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정중심복합도시건설청)",
+    "title": "국민의 제안, 행복도시의 내일로",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794951&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156794935",
+    "posted_at_iso": "2026-12-22T05:31:05.878389+00:00",
+    "priority": "하",
+    "reason": "장기요양보험료율은 노인 돌봄 재정 사안으로 대상이 성인·고령층이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "내년도 장기요양보험료율 0.9994% 확정, 초고령사회 대비 재정 안정성 확보",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794935&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "농림축산식품부",
+    "entities": [
+      "농림축산식품부"
+    ],
+    "item_id": "korea-kr-156794949",
+    "posted_at_iso": "2026-12-22T05:31:05.878397+00:00",
+    "priority": "하",
+    "reason": "원산지 표시 단속은 소비자 전반 사안으로 또래의 일상이나 권리와 직접 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "농축산물 원산지 표시 관리 강화 및  원산지 허위·왜곡 정보 엄정 대응",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794949&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부"
+    ],
+    "item_id": "korea-kr-156794940",
+    "posted_at_iso": "2026-12-22T05:31:05.878405+00:00",
+    "priority": "하",
+    "reason": "일자리·금융·주거를 아우르는 민생 프로젝트이나 대상이 성인 가구로 설계되어 학생과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "민생대전환의 첫 걸음  일자리-서민금융-주거의 「3대 민생 프로젝트」 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794940&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부"
+    ],
+    "item_id": "korea-kr-156794952",
+    "posted_at_iso": "2026-12-22T05:31:05.878422+00:00",
+    "priority": "하",
+    "reason": "산업용 전기요금 지역요금제 시행은 산업·기업 대상 정책으로 학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "산업용 지역요금제, 내년(2027년) 4월 1일 시행",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794952&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "문화체육관광부",
+    "entities": [
+      "국립5·18민주항쟁역사관",
+      "옛 전남도청"
+    ],
+    "item_id": "korea-kr-156794950",
+    "posted_at_iso": "2026-12-22T05:31:05.878430+00:00",
+    "priority": "하",
+    "reason": "역사관 신설은 교육적 가치는 있으나 운영조직 신설 자체는 학생과 직접 연결되지 않는 행정 소식이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "옛 전남도청 운영조직 '국립5·18민주항쟁역사관' 신설",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794950&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156794936",
+    "posted_at_iso": "2026-12-22T05:31:05.878438+00:00",
+    "priority": "하",
+    "reason": "첨단의료복합단지 생산시설 규제완화는 산업·연구 분야 사안으로 학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "의약품？의료기기 연구 성과 사업화 촉진, 첨복단지 내 생산시설 규모 규제 대폭 완화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794936&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부"
+    ],
+    "item_id": "korea-kr-156794942",
+    "posted_at_iso": "2026-12-22T05:31:05.878447+00:00",
+    "priority": "하",
+    "reason": "디지털포용 관련 전문가 토론회로 대상이 성인 정책 관계자에 한정된다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "인공지능 시대, 디지털포용의 길을 함께 묻다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794942&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "외교부",
+    "entities": [
+      "외교부",
+      "중소벤처기업부"
+    ],
+    "item_id": "korea-kr-156794923",
+    "posted_at_iso": "2026-12-22T05:31:05.878454+00:00",
+    "priority": "하",
+    "reason": "외교부-중기부 정책협의회는 중소기업 지원 행정 협의로 학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "제3차 외교부-중기부 정책협의회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794923&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "고용노동부",
+    "entities": [
+      "근로복지공단"
+    ],
+    "item_id": "korea-kr-156794938",
+    "posted_at_iso": "2026-12-22T05:31:05.878462+00:00",
+    "priority": "하",
+    "reason": "중소기업 노동자 퇴직연금 적립금 소식으로 대상이 성인 근로자에 한정된다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "중소기업 노동자 22만 명의 노후를 함께 준비하는 '푸른씨앗 ' 적립금 2조원 돌파, 2027년 더 큰 도약 시작...",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794938&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부"
+    ],
+    "item_id": "korea-kr-156794943",
+    "posted_at_iso": "2026-12-22T05:31:05.878470+00:00",
+    "priority": "하",
+    "reason": "초광역 산학협력지구는 대학·연구기관·기업 중심 사업으로 중학생과 직접 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "지역 주도 연구 산업 성장 기반 확대, 초광역 산학협력 지구 신규 지정 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794943&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "질병관리청",
+    "entities": [
+      "질병관리청",
+      "신장위구르자치구"
+    ],
+    "item_id": "korea-kr-156794945",
+    "posted_at_iso": "2026-12-22T05:31:05.878478+00:00",
+    "priority": "하",
+    "reason": "특정 해외지역 메르스 검역관리지역 지정으로 대상이 좁고 또래 일상과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(질병관리청)",
+    "title": "질병관리청, 중국 신장위구르자치구 '메르스 중점검역관리지역' 지정(12.22.화)",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794945&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
