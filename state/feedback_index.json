@@ -92428,5 +92428,100 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794945&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "국방부",
+    "entities": [
+      "국방부"
+    ],
+    "item_id": "korea-kr-156794954",
+    "posted_at_iso": "2026-12-22T05:54:42.460153+00:00",
+    "priority": "하",
+    "reason": "국방 통신망 구축 행사로 청소년의 권리·관심사와 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "『국방5G 특화망 개통기념식』 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794954&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "국방부",
+    "entities": [
+      "국군방첩사령부"
+    ],
+    "item_id": "korea-kr-156794953",
+    "posted_at_iso": "2026-12-22T05:54:42.460176+00:00",
+    "priority": "하",
+    "reason": "군 기록물 관련 시민단체 간담회로 청소년과 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "국방부, 구(舊) 국군방첩사령부 기록물 관련 시민단체 간담회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794953&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "문화체육관광부",
+    "entities": [
+      "문화체육관광부"
+    ],
+    "item_id": "korea-kr-156794932",
+    "posted_at_iso": "2026-12-22T05:54:42.460189+00:00",
+    "priority": "하",
+    "reason": "불법사이트 단속 성과 발표로 청소년의 권리나 일상에 규칙 변화가 없고 또래가 꼭 알아야 할 수준은 아니다",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "운영자 검거·사이트 폐쇄에도 끊임없이 되살아나는 불법사이트, 끝까지 추적해 추가 검거",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794932&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "법제처",
+    "entities": [
+      "법제처"
+    ],
+    "item_id": "korea-kr-156794957",
+    "posted_at_iso": "2026-12-22T05:54:42.460201+00:00",
+    "priority": "하",
+    "reason": "자격시험·취업 지원은 청년(성인) 대상 정책으로 중학생과 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(법제처)",
+    "title": "자격시험 응시 부담은 줄이고, 청년의 첫 출발 기회는 늘어난다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794957&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-22",
+    "dept": "산림청",
+    "entities": [
+      "중부지방산림청"
+    ],
+    "item_id": "korea-kr-156794934",
+    "posted_at_iso": "2026-12-22T05:54:42.460213+00:00",
+    "priority": "하",
+    "reason": "지역 산불감시 인프라 확충 성과 홍보로 또래의 일상이나 전국적 재난 이슈로 보기 어렵다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "중부지방산림청, 산불감시카메라 확충으로 '빈틈없는 산불 예방 체계' 구축",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794934&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
