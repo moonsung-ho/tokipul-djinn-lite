@@ -92908,5 +92908,329 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795021&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "문화체육관광부",
+    "entities": [
+      "문화체육관광부"
+    ],
+    "item_id": "korea-kr-156795071",
+    "posted_at_iso": "2026-12-23T01:04:01.133009+00:00",
+    "priority": "하",
+    "reason": "쇼핑 관광 행사로 또래의 일상이나 권리와 닿지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "'나만의 케이'를 찾는 여정, '2027 코리아그랜드세일' 개막",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795071&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "질병관리청",
+    "entities": [
+      "질병관리청"
+    ],
+    "item_id": "korea-kr-156795075",
+    "posted_at_iso": "2026-12-23T01:04:01.133029+00:00",
+    "priority": "하",
+    "reason": "질병관리 AI전환 내부 위원회 운영으로 또래와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(질병관리청)",
+    "title": "[12.23.보도참고자료] 인공지능 기반 질병관리 청사진 마련  제3차 질병관리 인공지능 전환(AX) 위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795075&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156795074",
+    "posted_at_iso": "2026-12-23T01:04:01.133038+00:00",
+    "priority": "하",
+    "reason": "정형외과·치과 의료기기 전문 심사 가이드라인으로 청소년 일상과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "[보도참고] 식약처, 정형용 이식용 뼈·치과용 골이식재 의료기기 심사 가이드라인 2종 마련",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795074&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "식품의약품안전처"
+    ],
+    "item_id": "korea-kr-156795073",
+    "posted_at_iso": "2026-12-23T01:04:01.133047+00:00",
+    "priority": "하",
+    "reason": "첨단 바이오 기술 규제 가이드라인으로 전문 산업 대상이라 청소년과 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "[보도참고] 식약처, 첨단 바이오 기술 발전에 발맞춰 규제 가이드라인 16종 공개",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795073&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "공정거래위원회",
+    "entities": [
+      "공정거래위원회"
+    ],
+    "item_id": "korea-kr-156795090",
+    "posted_at_iso": "2026-12-23T01:04:01.133081+00:00",
+    "priority": "하",
+    "reason": "금융투자 성인 소비자 약관 시정으로 청소년 당사자성이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(공정거래위원회)",
+    "title": "금융투자 분야 불공정 약관 시정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795090&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "산림청",
+    "entities": [
+      "산림청",
+      "국립산림과학원"
+    ],
+    "item_id": "korea-kr-156795079",
+    "posted_at_iso": "2026-12-23T01:04:01.133087+00:00",
+    "priority": "하",
+    "reason": "목재교육 표준지침은 전생애주기 대상 자료 개발로 학생 직접 대상 여부가 불명확하고 간접적이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "목재를 배우는 오늘, 지속가능한 내일 - 국립산림과학원, 목재교육의 새 기준 「전생애주기 연계 목재교육 표준지침」 발간",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795079&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "국가보훈부",
+    "entities": [
+      "국가보훈부",
+      "하나금융그룹"
+    ],
+    "item_id": "korea-kr-156795091",
+    "posted_at_iso": "2026-12-23T01:04:01.133094+00:00",
+    "priority": "하",
+    "reason": "참전유공자 대상 물품 전달 행사로 청소년과 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가보훈부)",
+    "title": "보훈부 하나금융그룹  참전유공자 겨울나기 물품 전달식 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795091&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "산업통상부",
+    "entities": [
+      "산업통상부"
+    ],
+    "item_id": "korea-kr-156795084",
+    "posted_at_iso": "2026-12-23T01:04:01.133101+00:00",
+    "priority": "하",
+    "reason": "광업 종사자 관련 산업 홍보로 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "산업발전의 근간, 미래를 여는 광업人",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795084&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156795088",
+    "posted_at_iso": "2026-12-23T01:04:01.133107+00:00",
+    "priority": "하",
+    "reason": "초국가범죄 피의자 송환 성과로 또래의 일상 안전과 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "어디로 숨든, 몇 년이 지나든...  끝까지 추적해 잡아온다.",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795088&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "산업통상부",
+    "entities": [
+      "산업통상부"
+    ],
+    "item_id": "korea-kr-156795086",
+    "posted_at_iso": "2026-12-23T01:04:01.133113+00:00",
+    "priority": "하",
+    "reason": "신기술 인증제도로 산업 실무 사안이며 청소년과 연결점이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "융합특례인증, 신기술-현행 기준 시차 해소하고 시장진출 길 열어",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795086&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "과학기술정보통신부",
+    "entities": [],
+    "item_id": "korea-kr-156795093",
+    "posted_at_iso": "2026-12-23T01:04:01.133120+00:00",
+    "priority": "하",
+    "reason": "일반 국민 대상 AI 서비스 제작 지원으로 청소년 당사자성이나 또래 관심사와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "인공지능을 배우던 국민,  이제는 인공지능 서비스를 직접 만든다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795093&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "조달청",
+    "entities": [
+      "조달청"
+    ],
+    "item_id": "korea-kr-156795082",
+    "posted_at_iso": "2026-12-23T01:04:01.133126+00:00",
+    "priority": "하",
+    "reason": "조달 품질관리 전문기관 협의체 구성으로 실제 처분이나 학생 관련 내용이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(조달청)",
+    "title": "조달청, 16개 전문기관과 손잡고 공공조달 품질관리 고도화에 나서다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795082&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "조달청",
+    "entities": [
+      "조달청"
+    ],
+    "item_id": "korea-kr-156795083",
+    "posted_at_iso": "2026-12-23T01:04:01.133132+00:00",
+    "priority": "하",
+    "reason": "조달업체 부당이득 환수 행정 조치로 청소년과 무관한 기업 규제 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(조달청)",
+    "title": "조달청, 직접생산 기준 위반 등 6개사 부당이득금 환수 추진",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795083&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부"
+    ],
+    "item_id": "korea-kr-156795087",
+    "posted_at_iso": "2026-12-23T01:04:01.133137+00:00",
+    "priority": "하",
+    "reason": "부처 내부 경진대회로 청소년과 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "중기부, '특별성과·적극행정 통합 경진대회' 개최… 우수사례 25건 선정으로 성과중심 조직운영 이어가",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795087&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "국가보훈부",
+    "entities": [
+      "국가보훈부",
+      "부여군"
+    ],
+    "item_id": "korea-kr-156795092",
+    "posted_at_iso": "2026-12-23T01:04:01.133144+00:00",
+    "priority": "하",
+    "reason": "성인 보훈 대상 시설 조성 사업으로 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가보훈부)",
+    "title": "충남권 국립호국원 사업부지 부여군 확정  2032년까지 조성",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795092&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "산업통상부",
+    "entities": [
+      "산업통상부"
+    ],
+    "item_id": "korea-kr-156795085",
+    "posted_at_iso": "2026-12-23T01:04:01.133150+00:00",
+    "priority": "하",
+    "reason": "국가 간 경제협정 발효로 청소년 일상과 직접 닿지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "한-에콰도르 SECA, 12.28일 발효",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795085&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-23",
+    "dept": "행정중심복합도시건설청",
+    "entities": [
+      "행정중심복합도시건설청"
+    ],
+    "item_id": "korea-kr-156795077",
+    "posted_at_iso": "2026-12-23T01:04:01.133159+00:00",
+    "priority": "하",
+    "reason": "평생교육원의 건축상 수상 소식으로 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정중심복합도시건설청)",
+    "title": "행복도시 평생교육원,  2026 녹색건축대전 국토부장관상 수상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795077&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
