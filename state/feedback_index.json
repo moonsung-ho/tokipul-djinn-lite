@@ -94062,5 +94062,312 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795219&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "국세청",
+    "entities": [
+      "국세청"
+    ],
+    "item_id": "korea-kr-156795325",
+    "posted_at_iso": "2026-12-24T02:17:07.482263+00:00",
+    "priority": "하",
+    "reason": "국세청 내부 포상·인사 행사로 학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국세청)",
+    "title": "\"오늘의 성과를 내일의 혁신으로\"  국세청, 특별성과포상금 및 적극행정 우수공무원 시상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795325&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156795324",
+    "posted_at_iso": "2026-12-24T02:17:07.482293+00:00",
+    "priority": "하",
+    "reason": "제약기업 인증 확대는 산업정책으로 청소년 일상과 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "14년 만의 인증제 전면 개편 후 혁신형 제약기업 10개 사 신규인증, 총 57개 사로 확대",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795324&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "재정경제부",
+    "entities": [
+      "재정경제부"
+    ],
+    "item_id": "korea-kr-156795319",
+    "posted_at_iso": "2026-12-24T02:17:07.482303+00:00",
+    "priority": "하",
+    "reason": "개인투자용 국채 발행계획은 성인 투자자 대상 금융정책이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(재정경제부)",
+    "title": "2027년 1월 개인투자용 국채 발행계획 발표",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795319&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "교육부",
+    "entities": [],
+    "item_id": "korea-kr-156795316",
+    "posted_at_iso": "2026-12-24T02:17:07.482311+00:00",
+    "priority": "하",
+    "reason": "대학(대학원) 등록금 인상률 산정은 대상이 대학생으로 중학생 당사자성이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(교육부)",
+    "title": "[보도참고자료] 2027학년도 대학(대학원) 등록금 인상률 산정방법 공고",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795316&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "기획예산처",
+    "entities": [
+      "기획예산처"
+    ],
+    "item_id": "korea-kr-156795309",
+    "posted_at_iso": "2026-12-24T02:17:07.482319+00:00",
+    "priority": "하",
+    "reason": "부담금운용심의위원회 개최는 내부 행정 절차로 알맹이가 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기획예산처)",
+    "title": "「2026년 제7차 부담금운용심의위원회」개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795309&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "문화체육관광부",
+    "entities": [
+      "강유정",
+      "문화체육관광부"
+    ],
+    "item_id": "korea-kr-156795323",
+    "posted_at_iso": "2026-12-24T02:17:07.482327+00:00",
+    "priority": "하",
+    "reason": "지역서점 활성화 간담회의 '젊은 서점인'은 성인 자영업자로 청소년 당사자가 아니다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "강유정 장관, 젊은 서점인들과  지역서점 활성화 방안 모색",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795323&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "개인정보보호위원회",
+    "entities": [
+      "델인터내셔널",
+      "개인정보보호위원회"
+    ],
+    "item_id": "korea-kr-156795314",
+    "posted_at_iso": "2026-12-24T02:17:07.482334+00:00",
+    "priority": "하",
+    "reason": "특정 기업에 대한 과징금 처분으로 청소년 일상과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(개인정보보호위원회)",
+    "title": "개인정보위, 안전조치 의무 위반한 델인터내셔널에 6억 3,400만 원 과징금 부과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795314&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "국가유산청",
+    "entities": [
+      "국가유산청"
+    ],
+    "item_id": "korea-kr-156795303",
+    "posted_at_iso": "2026-12-24T02:17:07.482341+00:00",
+    "priority": "하",
+    "reason": "국가유산수리 기술 협력은 행정 실무 사안으로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가유산청)",
+    "title": "국가유산청, 4개 부처와 협력해 국가유산수리 내 현대기술 도입 나선다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795303&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "조달청",
+    "entities": [
+      "조달청"
+    ],
+    "item_id": "korea-kr-156795302",
+    "posted_at_iso": "2026-12-24T02:17:07.482349+00:00",
+    "priority": "하",
+    "reason": "시설공사 입찰 동향은 조달 실무 통계로 알맹이가 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(조달청)",
+    "title": "시설공사 주간('26.12.28.~'26.12.31.)입찰 동향",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795302&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "국가보훈부",
+    "entities": [
+      "여수",
+      "국가보훈부"
+    ],
+    "item_id": "korea-kr-156795310",
+    "posted_at_iso": "2026-12-24T02:17:07.482355+00:00",
+    "priority": "하",
+    "reason": "지역 보훈시설 지정 소식으로 전국 또래 대상 일반 관심사로 보기 어렵다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가보훈부)",
+    "title": "여수 순국장병 공동묘지, 전남.광주지역 첫 국가관리묘역 지정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795310&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부",
+      "온누리상품권"
+    ],
+    "item_id": "korea-kr-156795301",
+    "posted_at_iso": "2026-12-24T02:17:07.482362+00:00",
+    "priority": "하",
+    "reason": "온누리상품권 판매실적과 전통시장 혜택 확대는 성인 소비자·상인 대상 경제정책이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "온누리상품권 역대 최대 6.1조원 판매...2027년 전통시장 소비혜택 최대 15%로 확대",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795301&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156795318",
+    "posted_at_iso": "2026-12-24T02:17:07.482368+00:00",
+    "priority": "하",
+    "reason": "AI 일자리 녹서는 노동시장 정책으로 대상이 성인 구직자·노동자다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "인공지능(AI) 시대 일자리의 미래,  국민이 던진 1만 5천개의 질문",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795318&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156795317",
+    "posted_at_iso": "2026-12-24T02:17:07.482380+00:00",
+    "priority": "하",
+    "reason": "경비·청소노동자 간담회는 성인 노동 현안으로 청소년과 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "입주민과 함께 따뜻한 일터를 만들어 갑니다.",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795317&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "원자력안전위원회",
+    "entities": [
+      "원자력안전위원회"
+    ],
+    "item_id": "korea-kr-156795326",
+    "posted_at_iso": "2026-12-24T02:17:07.482387+00:00",
+    "priority": "하",
+    "reason": "원자력시설 운영변경허가 심의는 일반 행정 절차로 또래와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(원자력안전위원회)",
+    "title": "제2026-21회 원자력안전위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795326&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "방송미디어통신위원회"
+    ],
+    "item_id": "korea-kr-156795312",
+    "posted_at_iso": "2026-12-24T02:17:07.482393+00:00",
+    "priority": "하",
+    "reason": "해외 OTT 시장 진출 전략은 산업·통상 실무 자료로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "중국·베트남, 해외 OTT 시장 진출 전략은?",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795312&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부",
+      "소소정책협의회"
+    ],
+    "item_id": "korea-kr-156795296",
+    "posted_at_iso": "2026-12-24T02:17:07.482401+00:00",
+    "priority": "하",
+    "reason": "소상공인 정책협의회 출범은 성인 자영업자 대상 협의체 구성으로 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "중기부, 소상공인 정책의 새로운 소통 창구'소소정책협의회' 출범",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795296&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
