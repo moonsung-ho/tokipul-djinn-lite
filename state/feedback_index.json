@@ -94698,5 +94698,43 @@
     "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261223172949140",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "국무조정실",
+    "entities": [
+      "한성숙"
+    ],
+    "item_id": "korea-kr-156795383",
+    "posted_at_iso": "2026-12-24T17:04:07.885042+00:00",
+    "priority": "하",
+    "reason": "국무총리의 사회복지 현장방문은 성인 복지 대상 행사로 청소년과 직접 관련이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 한성숙 국무총리 사회복지 현장방문 및 간담회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795383&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-24",
+    "dept": "보건복지부",
+    "entities": [
+      "국민연금기금운용위원회"
+    ],
+    "item_id": "korea-kr-156795384",
+    "posted_at_iso": "2026-12-24T17:04:07.885073+00:00",
+    "priority": "하",
+    "reason": "국민연금기금 운용은 성인 가입자 대상 정책으로 청소년과 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "제9차 국민연금기금운용위원회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795384&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
