@@ -94789,5 +94789,25 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795378&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-25",
+    "dept": "기획예산처",
+    "entities": [
+      "기획예산처",
+      "혁신도시"
+    ],
+    "item_id": "korea-kr-156795398",
+    "posted_at_iso": "2026-12-25T02:12:39.144182+00:00",
+    "priority": "하",
+    "reason": "혁신도시 기업 입주·공공기관 협업 지원은 성인 경제정책으로 청소년과 접점이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(기획예산처)",
+    "title": "(보도설명)이제 혁신도시 기업의 입주와 성장  공공기관 협업 등 전 과정을 지원합니다.",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795398&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
