@@ -94828,5 +94828,22 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-25",
+    "dept": "행정안전부",
+    "entities": [],
+    "item_id": "korea-kr-156795397",
+    "posted_at_iso": "2026-12-25T17:05:24.805532+00:00",
+    "priority": "하",
+    "reason": "특정 선박 충돌·해양오염 사고에 대한 성인 행정기관의 긴급지시로 청소년과 직접 이어지는 지점이 없고 본문 내용도 확인되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "행정안전부 장관, 전남광주시 진도군 선박(석유제품운반선) 충돌, 해양오염 사고  관련 긴급지시",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795397&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
