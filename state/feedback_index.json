@@ -94809,5 +94809,24 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795398&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-25",
+    "dept": "외교부",
+    "entities": [
+      "한일 외교장관"
+    ],
+    "item_id": "korea-kr-156795399",
+    "posted_at_iso": "2026-12-25T05:01:34.275709+00:00",
+    "priority": "하",
+    "reason": "외교장관 간 통상적 통화로 또래의 일상이나 관심사와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(외교부)",
+    "title": "한일 외교장관 통화(12.25) 결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
