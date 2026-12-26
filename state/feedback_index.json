@@ -94845,5 +94845,45 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795397&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-26",
+    "dept": "문화체육관광부",
+    "entities": [
+      "강유정",
+      "반디돌봄센터"
+    ],
+    "item_id": "korea-kr-156795412",
+    "posted_at_iso": "2026-12-26T09:27:28.030903+00:00",
+    "priority": "하",
+    "reason": "예술인 자녀돌봄센터는 성인(예술인) 대상 복지시설로 청소년 당사자성이나 관심사와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-25",
+    "dept": "농림축산식품부",
+    "entities": [
+      "청주",
+      "충주"
+    ],
+    "item_id": "korea-kr-156795411",
+    "posted_at_iso": "2026-12-26T09:27:28.030934+00:00",
+    "priority": "하",
+    "reason": "구제역 방역은 지역 축산 행정 사안으로 또래의 일상이나 관심사와 직접 이어지지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795411&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
