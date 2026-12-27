@@ -95144,5 +95144,24 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795425&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-27",
+    "dept": "국토교통부",
+    "entities": [
+      "경의중앙선"
+    ],
+    "item_id": "korea-kr-156795417",
+    "posted_at_iso": "2026-12-27T19:28:40.591416+00:00",
+    "priority": "하",
+    "reason": "출퇴근 성인 통근객 대상의 열차 운행 개선으로 청소년 당사자성이나 또래 관심사와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "경의중앙선, 출퇴근길 기다림 줄이고 이용은 더 편리하게",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795417&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
