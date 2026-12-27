@@ -95086,5 +95086,63 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795421&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-27",
+    "dept": "재정경제부",
+    "entities": [
+      "재정경제부"
+    ],
+    "item_id": "korea-kr-156795460",
+    "posted_at_iso": "2026-12-27T14:15:53.139484+00:00",
+    "priority": "하",
+    "reason": "경제현안간담회는 성인 경제정책 실무 논의로 또래와 직접 이어지지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(재정경제부)",
+    "title": "경제현안간담회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795460&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-27",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부",
+      "장흥"
+    ],
+    "item_id": "korea-kr-156795459",
+    "posted_at_iso": "2026-12-27T14:15:53.139502+00:00",
+    "priority": "하",
+    "reason": "고위직 조문 방문은 인사·동정성 보도로 또래가 알아야 할 사안이 아니다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "보건복지부 제1차관, 장흥 화재 빈소 방문하여 조문",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795459&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-27",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "기후에너지환경부"
+    ],
+    "item_id": "korea-kr-156795425",
+    "posted_at_iso": "2026-12-27T14:15:53.139510+00:00",
+    "priority": "하",
+    "reason": "포장재 설계 환경부담 저감은 산업·기업 대상 정책으로 또래 일상과 직접 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "화장품·음료병 포장, 설계 단계부터 환경 부담 줄인다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795425&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
