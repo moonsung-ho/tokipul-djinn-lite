@@ -95423,5 +95423,372 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795598&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156795618",
+    "posted_at_iso": "2026-12-28T13:57:38.158036+00:00",
+    "priority": "하",
+    "reason": "고용노동부 내부 정보보호 대책회의로 청소년과 무관한 행정 실무다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "(참고) 고용노동부, '정보보호 긴급대응 대책회의' 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795618&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청"
+    ],
+    "item_id": "korea-kr-156795630",
+    "posted_at_iso": "2026-12-28T13:57:38.158062+00:00",
+    "priority": "하",
+    "reason": "경찰 내부 인사·승진 사안으로 청소년과 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "146명 송환 뒤엔 해외 파견 경찰관 있었다… 경찰청장, 파견자 특별승진·승급",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795630&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "중소벤처기업부",
+    "entities": [
+      "중소벤처기업부"
+    ],
+    "item_id": "korea-kr-156795628",
+    "posted_at_iso": "2026-12-28T13:57:38.158071+00:00",
+    "priority": "하",
+    "reason": "소상공인 융자·지원 통합공고로 대상이 성인 사업자다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(중소벤처기업부)",
+    "title": "2027년 소상공인 지원사업·융자 통합 공고 - 경영안전망 강화 및 정책자금 공급 확대에 중점 -",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795628&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "교육재정과",
+    "entities": [
+      "전국연합학력평가"
+    ],
+    "item_id": "sen-notice-20261228175851204",
+    "posted_at_iso": "2026-12-28T13:57:38.158079+00:00",
+    "priority": "하",
+    "reason": "전국연합학력평가는 주로 고교생 대상이고 이 공고는 인쇄·배송 업체 선정 결과만 다루는 절차성 공고라 알맹이가 없다.",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "2027학년도 전국연합학력평가 OMR 답안지 등 인쇄·배송 지명경쟁입찰 참가 자격업체 선정결과 공고",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261228175851204",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "국무조정실",
+    "entities": [
+      "조세심판원"
+    ],
+    "item_id": "korea-kr-156795646",
+    "posted_at_iso": "2026-12-28T13:57:38.158112+00:00",
+    "priority": "하",
+    "reason": "조세심판 행정 실무 행사로 청소년과 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 2026 조세심판원 심포지엄 및 우수심판례 보고회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795646&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "국무조정실",
+    "entities": [
+      "광주 군 공항"
+    ],
+    "item_id": "korea-kr-156795644",
+    "posted_at_iso": "2026-12-28T13:57:38.158120+00:00",
+    "priority": "하",
+    "reason": "지역 군공항 이전사업 지원위원회 운영으로 청소년과 접점이 없는 지역 인프라 행정이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 국무조정실장 주재 광주 군 공항 이전사업 지원위원회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795644&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "식품의약품안전처",
+    "entities": [
+      "수입 데침 고사리",
+      "카드뮴"
+    ],
+    "item_id": "korea-kr-156795647",
+    "posted_at_iso": "2026-12-28T13:57:38.158127+00:00",
+    "priority": "하",
+    "reason": "특정 수입식품 한정 회수 조치로 학교 급식과 연결점이 보이지 않아 또래 관심사로 약하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(식품의약품안전처)",
+    "title": "[보도참고] 카드뮴 초과 검출된 수입 데침 고사리 회수 조치",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795647&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "산업통상부",
+    "entities": [
+      "5극3특",
+      "부산"
+    ],
+    "item_id": "korea-kr-156795634",
+    "posted_at_iso": "2026-12-28T13:57:38.158139+00:00",
+    "priority": "하",
+    "reason": "산업정책 현장행보 마무리 보고로 성인 산업 정책 대상이다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "『5극3특 全권역별 현장행보 ⓫』2026년 5극3특 현장행보 부산에서 마무리 1년간 들은 현장의 목소리, 내년 성과로 잇는다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795634&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "법무부",
+    "entities": [
+      "검찰총장후보추천위원회"
+    ],
+    "item_id": "korea-kr-156795645",
+    "posted_at_iso": "2026-12-28T13:57:38.158147+00:00",
+    "priority": "하",
+    "reason": "검찰총장 후보 추천위 회의 결과는 아직 처분이 아닌 절차 진행 단계라 당장 기사화할 알맹이가 약하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(법무부)",
+    "title": "검찰총장후보추천위원회 회의 결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795645&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "국방부",
+    "entities": [
+      "광주 군 공항"
+    ],
+    "item_id": "korea-kr-156795640",
+    "posted_at_iso": "2026-12-28T13:57:38.158153+00:00",
+    "priority": "하",
+    "reason": "군공항 이전부지 주변지역 결정은 지역 성인 대상 보상·규제 행정으로 청소년과 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "광주 군 공항 이전부지 주변지역 결정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795640&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "국방부",
+    "entities": [
+      "국방부"
+    ],
+    "item_id": "korea-kr-156795620",
+    "posted_at_iso": "2026-12-28T13:57:38.158160+00:00",
+    "priority": "하",
+    "reason": "국방 정책자문위원회 회의로 청소년과 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "국방부, '승리하는 대한민국 국군' 육성을 위한  민간의 지혜를 모으다.",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795620&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "산림청",
+    "entities": [
+      "북부지방산림청"
+    ],
+    "item_id": "korea-kr-156795637",
+    "posted_at_iso": "2026-12-28T13:57:38.158166+00:00",
+    "priority": "하",
+    "reason": "산림청 내부 성과공유회·시상 행사로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "북부지방산림청, '2026년 성과공유회' 개최… 7개 분야 최우수상 석권",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795637&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "산업통상부",
+    "entities": [
+      "통영"
+    ],
+    "item_id": "korea-kr-156795635",
+    "posted_at_iso": "2026-12-28T13:57:38.158173+00:00",
+    "priority": "하",
+    "reason": "장관의 현장 방문 동정 기사로 청소년과 접점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "산업부 장관,  통영 활어 수입 현장 및 양식장 방문",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795635&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "새만금개발청",
+    "entities": [
+      "새만금개발청",
+      "새만금 AI 특화 시범도시"
+    ],
+    "item_id": "korea-kr-156795610",
+    "posted_at_iso": "2026-12-28T13:57:38.158180+00:00",
+    "priority": "하",
+    "reason": "새만금 AI 특화 시범도시 실행방안은 지역 개발 정책으로 청소년과 접점이 보이지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(새만금개발청)",
+    "title": "새만금개발청, '새만금 AI 특화 시범도시' 실행 방안 구체화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795610&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "행정안전부",
+    "entities": [
+      "농식품부",
+      "산림청"
+    ],
+    "item_id": "korea-kr-156795632",
+    "posted_at_iso": "2026-12-28T13:57:38.158187+00:00",
+    "priority": "하",
+    "reason": "공직자 포상금 평가 결과는 행정 내부 인사 사안으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "성과 낸 공직자에게 제때 제대로 보상 특별성과 포상금 첫 정기평가, 농식품부·산림청 대통령상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795632&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "행정중심복합도시건설청",
+    "entities": [
+      "세종지방법원",
+      "세종지방공소청"
+    ],
+    "item_id": "korea-kr-156795629",
+    "posted_at_iso": "2026-12-28T13:57:38.158194+00:00",
+    "priority": "하",
+    "reason": "세종 법원·공소청 건립 예산 확보는 지역 인프라 행정으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정중심복합도시건설청)",
+    "title": "세종지방법원·세종지방공소청 건립,  예산 확보로 속도낸다.",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795629&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "기후에너지환경부",
+    "entities": [
+      "온실가스 배출권",
+      "한국형 시장 안정화 제도"
+    ],
+    "item_id": "korea-kr-156795639",
+    "posted_at_iso": "2026-12-28T13:57:38.158207+00:00",
+    "priority": "하",
+    "reason": "탄소배출권 시장 안정화 제도는 기업 대상의 전문 경제 메커니즘이라 또래 관심사와 거리가 멀다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(기후에너지환경부)",
+    "title": "온실가스 배출권 가격 급등락 막는 '한국형 시장 안정화 제도' 내년 본격 시행",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795639&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "",
+    "entities": [
+      "AX시대 교사 개발자를 위한 문제 해결 안내서"
+    ],
+    "item_id": "sen-press-192887",
+    "posted_at_iso": "2026-12-28T13:57:38.158219+00:00",
+    "priority": "하",
+    "reason": "교사 대상 AI 개발 안내서로 학생의 권리·일상에 직접 닿지 않고 또래의 관심사로도 거리가 멀다.",
+    "slack_skipped": true,
+    "source": "서울시교육청 보도자료",
+    "title": "전국 최초, 서울시교육청 「AX시대, 교사 개발자를 위한 문제 해결   안내서」발간",
+    "url": "https://enews.sen.go.kr/news/view.do?bbsSn=192887&step1=3&step2=1",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-28",
+    "dept": "고용노동부",
+    "entities": [
+      "새소리단"
+    ],
+    "item_id": "korea-kr-156795613",
+    "posted_at_iso": "2026-12-28T13:57:38.158230+00:00",
+    "priority": "하",
+    "reason": "정부 내부 공무원 시상식으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "정부혁신·적극행정 우수 공무원 시상 제8기 새소리단 1년 성과도 공유",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795613&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
