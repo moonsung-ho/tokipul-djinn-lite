@@ -96541,5 +96541,44 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795846&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-30",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156795906",
+    "posted_at_iso": "2026-12-29T21:47:23.925335+00:00",
+    "priority": "하",
+    "reason": "노인 의료급여 수급권자 대상 정책으로 청소년과 무관하다",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795906&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "해양수산부",
+    "entities": [
+      "해양수산부",
+      "해상풍력"
+    ],
+    "item_id": "korea-kr-156795857",
+    "posted_at_iso": "2026-12-29T21:47:23.925386+00:00",
+    "priority": "하",
+    "reason": "해상풍력 예비지구 지정은 에너지 산업 정책으로 대상이 사업자·성인이며 청소년과 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양수산부)",
+    "title": "해상풍력 정부 주도 계획입지 시대 연다… 첫 예비지구 2.5GW 지정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795857&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
