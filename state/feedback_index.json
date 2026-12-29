@@ -96271,5 +96271,275 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795803&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "산림청",
+    "entities": [
+      "대형진화차",
+      "산림청"
+    ],
+    "item_id": "korea-kr-156795842",
+    "posted_at_iso": "2026-12-29T14:34:53.889469+00:00",
+    "priority": "하",
+    "reason": "산불 진화 장비 실증 소식으로 또래의 일상이나 직접적 관심사와 거리가 있다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "\"6톤 물 싣고 산불현장 누빈다···국산 대형진화차, 조기 실증 착수\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795842&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "고용노동부",
+    "entities": [
+      "청년고용촉진 특별법"
+    ],
+    "item_id": "korea-kr-156795849",
+    "posted_at_iso": "2026-12-29T14:34:53.889492+00:00",
+    "priority": "하",
+    "reason": "청년고용촉진법 개정은 성인 구직자를 대상으로 하여 또래와 직접 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "(참고) 「청년고용촉진 특별법」 일부개정법률안 국회 본회의 통과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795849&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "국무조정실",
+    "entities": [
+      "한성숙",
+      "세종특별자치시지원위원회"
+    ],
+    "item_id": "korea-kr-156795863",
+    "posted_at_iso": "2026-12-29T14:34:53.889507+00:00",
+    "priority": "하",
+    "reason": "세종시 지원위원회 운영 보고는 행정 절차성 사안으로 또래와 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 한성숙 국무총리 주재 세종특별자치시지원위원회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795863&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "국토교통부",
+    "entities": [
+      "김이탁",
+      "제주도청"
+    ],
+    "item_id": "korea-kr-156795865",
+    "posted_at_iso": "2026-12-29T14:34:53.889516+00:00",
+    "priority": "하",
+    "reason": "제주도 발전방안 간담회 차관 동정으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "[차관동정] 김이탁 제1차관, \"제주도민이 체감할 수 있는 발전 방안, 관계부처와 조속히 마련\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795865&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "행정안전부",
+    "entities": [
+      "공무원노동조합"
+    ],
+    "item_id": "korea-kr-156795848",
+    "posted_at_iso": "2026-12-29T14:34:53.889524+00:00",
+    "priority": "하",
+    "reason": "공무원노동조합과의 협력 방안으로 또래와 닿지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "국민에게 신뢰받는 공직사회,  공무원노동조합과 함께 만든다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795848&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "농림축산식품부",
+    "entities": [
+      "농촌창업 네트워크"
+    ],
+    "item_id": "korea-kr-156795870",
+    "posted_at_iso": "2026-12-29T14:34:53.889532+00:00",
+    "priority": "하",
+    "reason": "농촌 창업 네트워크 성과공유회는 성인 창업자 대상 행사다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실!",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795870&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "보편적 시청권",
+      "방송미디어통신위원회"
+    ],
+    "item_id": "korea-kr-156795855",
+    "posted_at_iso": "2026-12-29T14:34:53.889538+00:00",
+    "priority": "하",
+    "reason": "협의체 구성 단계로 실제 처분이 아니며 과거 유사 사례도 기사감이 아니었다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "보편적 시청권 보장 위해 각계 전문가 머리 맞댄다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795855&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "새만금개발청",
+    "entities": [
+      "새만금 제2산단"
+    ],
+    "item_id": "korea-kr-156795871",
+    "posted_at_iso": "2026-12-29T14:34:53.889546+00:00",
+    "priority": "하",
+    "reason": "산업단지 인허가 절차로 청소년과 직접 닿는 지점이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(새만금개발청)",
+    "title": "새만금 제2산단  인허가 절차 본격화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795871&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "농림축산식품부",
+    "entities": [
+      "농림축산식품부"
+    ],
+    "item_id": "korea-kr-156795864",
+    "posted_at_iso": "2026-12-29T14:34:53.889555+00:00",
+    "priority": "하",
+    "reason": "쌀 가격 수급 정책은 농업 경제 사안으로 또래와 직접 이어지지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(농림축산식품부)",
+    "title": "선제적 수급 정책으로 쌀 가격 안정 달성",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795864&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "인사혁신처",
+    "entities": [
+      "인사혁신처",
+      "민간경력자 일괄채용시험"
+    ],
+    "item_id": "korea-kr-156795873",
+    "posted_at_iso": "2026-12-29T14:34:53.889561+00:00",
+    "priority": "하",
+    "reason": "성인 대상 공무원 경력채용 합격자 발표로 또래와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(인사혁신처)",
+    "title": "인공지능 전문가 등 민간경력자 206명 합격",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795873&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "고용노동부",
+    "entities": [
+      "고용노동부"
+    ],
+    "item_id": "korea-kr-156795850",
+    "posted_at_iso": "2026-12-29T14:34:53.889568+00:00",
+    "priority": "하",
+    "reason": "청년 일자리 정책은 대학 졸업자 등 성인 대상으로 중학생과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "인공지능(AI) 시대, 정부와 기업이 함께  청년 일자리 길을 열다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795850&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "방송미디어통신위원회",
+    "entities": [
+      "방송미디어통신위원회",
+      "인공지능서비스 이용자보호 민관협의체"
+    ],
+    "item_id": "korea-kr-156795853",
+    "posted_at_iso": "2026-12-29T14:34:53.889575+00:00",
+    "priority": "하",
+    "reason": "AI 서비스 이용자 보호를 위한 민관협의체 구성 단계로 실제 결정이 아니다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(방송미디어통신위원회)",
+    "title": "인공지능서비스 이용자 선택권 보장 제도 민관이 함께 마련한다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795853&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "행정안전부",
+    "entities": [
+      "세종시"
+    ],
+    "item_id": "korea-kr-156795861",
+    "posted_at_iso": "2026-12-29T14:34:53.889581+00:00",
+    "priority": "하",
+    "reason": "세종 이전 공무원 정착 지원 대책으로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "중앙행정기관·공공기관 세종이전 앞두고 이주자 정착 지원대책 마련, 세종시 정주기반 개선 방안도 논의",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795861&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "행정안전부",
+    "entities": [],
+    "item_id": "korea-kr-156795846",
+    "posted_at_iso": "2026-12-29T14:34:53.889599+00:00",
+    "priority": "하",
+    "reason": "지방정부 시상 행사는 행정 내부 사안으로 또래와 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "지방행정 경쟁력 강화에 앞장선  우수 지방정부 시상",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795846&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
