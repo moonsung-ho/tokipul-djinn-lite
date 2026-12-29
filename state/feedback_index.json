@@ -95984,5 +95984,292 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795691&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "재정경제부",
+    "entities": [],
+    "item_id": "korea-kr-156795832",
+    "posted_at_iso": "2026-12-29T06:20:10.719318+00:00",
+    "priority": "하",
+    "reason": "기업 공급망 사업자 선정으로 청소년과 접점이 없는 산업 행정이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(재정경제부)",
+    "title": "'26년 하반기 공급망안정화 선도사업자 선정 결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795832&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "문화체육관광부",
+    "entities": [
+      "문화체육관광부"
+    ],
+    "item_id": "korea-kr-156795808",
+    "posted_at_iso": "2026-12-29T06:20:10.719349+00:00",
+    "priority": "하",
+    "reason": "한중 문화 협의체 출범은 성인·기관 간 교류로 청소년 직접 참여 내용이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(문화체육관광부)",
+    "title": "'한중 문화로 가까이 협의체(TF)' 출범, 문화 교류·협력 넓힌다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795808&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "해양수산부",
+    "entities": [
+      "해양수산부"
+    ],
+    "item_id": "korea-kr-156795827",
+    "posted_at_iso": "2026-12-29T06:20:10.719363+00:00",
+    "priority": "하",
+    "reason": "공영 항로 운영 체계 개편은 성인 대상 해운 행정으로 청소년과 접점이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양수산부)",
+    "title": "70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795827&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "국무조정실",
+    "entities": [
+      "국무조정실"
+    ],
+    "item_id": "korea-kr-156795817",
+    "posted_at_iso": "2026-12-29T06:20:10.719375+00:00",
+    "priority": "하",
+    "reason": "부동산 불법행위 대응협의회는 성인 부동산 시장 행정 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국무조정실)",
+    "title": "[보도자료] 제26차 부동산 불법행위 대응협의회",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795817&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부",
+      "포천-철원 고속도로",
+      "남해고속도로"
+    ],
+    "item_id": "korea-kr-156795818",
+    "posted_at_iso": "2026-12-29T06:20:10.719386+00:00",
+    "priority": "하",
+    "reason": "고속도로 예비타당성 통과는 지역 인프라 사안으로 청소년과 직접 닿지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "[참고] 포천-철원 고속도로 신설·남해고속도로 창원-진영 구간 확장 '예타 통과'",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795818&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "국가데이터처",
+    "entities": [
+      "국가데이터처"
+    ],
+    "item_id": "korea-kr-156795814",
+    "posted_at_iso": "2026-12-29T06:20:10.719398+00:00",
+    "priority": "하",
+    "reason": "통계등록부 구축은 행정 인프라 사안으로 사회상을 보여주는 통계가 아니다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국가데이터처)",
+    "title": "「신규 통계등록부  구축 및 서비스 개시」보도자료",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795814&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "개인정보보호위원회",
+    "entities": [
+      "개인정보보호위원회"
+    ],
+    "item_id": "korea-kr-156795812",
+    "posted_at_iso": "2026-12-29T06:20:10.719410+00:00",
+    "priority": "하",
+    "reason": "기관 내부 직원 포상 소식으로 절차성 보도자료다",
+    "slack_skipped": true,
+    "source": "정책브리핑(개인정보보호위원회)",
+    "title": "개인정보위, 업무혁신에 기여한  직원 대상 올해의 최고성과 선정",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795812&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부"
+    ],
+    "item_id": "korea-kr-156795825",
+    "posted_at_iso": "2026-12-29T06:20:10.719422+00:00",
+    "priority": "하",
+    "reason": "기업 대상 보안 간담회로 청소년과 무관한 산업 실무 사안이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "과기정통부, 국내 주요 클라우드 기업(CSP)    보안 간담회 개최",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795825&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "산림청",
+    "entities": [
+      "산림청",
+      "국립수목원"
+    ],
+    "item_id": "korea-kr-156795824",
+    "posted_at_iso": "2026-12-29T06:20:10.719440+00:00",
+    "priority": "하",
+    "reason": "국립수목원의 연간 성과 홍보성 보도자료로 구체적 청소년 프로그램 언급이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산림청)",
+    "title": "국립수목원, 소통과 안전, 나눔으로 채운 혁신의 한 해",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795824&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "법무부",
+    "entities": [
+      "법무부"
+    ],
+    "item_id": "korea-kr-156795828",
+    "posted_at_iso": "2026-12-29T06:20:10.719451+00:00",
+    "priority": "하",
+    "reason": "교정시설 부지 선정은 성인 행정 사안으로 청소년과 이어지지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(법무부)",
+    "title": "법무부, 「교정시설 조성 부지 선정 공모」 결과 발표",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795828&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "보건복지부",
+    "entities": [
+      "보건복지부"
+    ],
+    "item_id": "korea-kr-156795811",
+    "posted_at_iso": "2026-12-29T06:20:10.719462+00:00",
+    "priority": "하",
+    "reason": "지역 돌봄 통합지원은 노인·요양 중심 정책으로 청소년과 접점이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(보건복지부)",
+    "title": "어디 살든 충분한 의료·요양·돌봄 보장",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795811&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "산업통상부",
+    "entities": [
+      "산업통상부"
+    ],
+    "item_id": "korea-kr-156795822",
+    "posted_at_iso": "2026-12-29T06:20:10.719472+00:00",
+    "priority": "하",
+    "reason": "자원 공급망 위기 대응은 민관 산업 정책으로 청소년과 직접 관련이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "자원 공급망 전반으로  민관합동 위기 대응체계 강화",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795822&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "국토교통부",
+    "entities": [
+      "국토교통부"
+    ],
+    "item_id": "korea-kr-156795810",
+    "posted_at_iso": "2026-12-29T06:20:10.719483+00:00",
+    "priority": "하",
+    "reason": "정비사업 조합 위법행위 점검은 성인 부동산 재개발 행정이다",
+    "slack_skipped": true,
+    "source": "정책브리핑(국토교통부)",
+    "title": "정비사업 조합 위법행위 특별현장점검 결과",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795810&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "과학기술정보통신부"
+    ],
+    "item_id": "korea-kr-156795816",
+    "posted_at_iso": "2026-12-29T06:20:10.719493+00:00",
+    "priority": "하",
+    "reason": "알뜰폰 사업자 전파사용료 감면은 통신업계 대상 정책으로 청소년 이용자와 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "중소·중견 알뜰폰 전파사용료 감면율 90%로 대폭 확대 이용자 보호·정보보호 법령 위반 사업자는 감면율 축소",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795816&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-29",
+    "dept": "과학기술정보통신부",
+    "entities": [
+      "한국과학기술원",
+      "제주대학교"
+    ],
+    "item_id": "korea-kr-156795803",
+    "posted_at_iso": "2026-12-29T06:20:10.719504+00:00",
+    "priority": "하",
+    "reason": "대학원 출범은 대학원생·대학 대상 사안으로 중학생과 직접 연결되지 않는다",
+    "slack_skipped": true,
+    "source": "정책브리핑(과학기술정보통신부)",
+    "title": "한국과학기술원-제주대 공동대학원 출범, 4대 과기원과 제주도가 과학기술 핵심인재 양성 위해 손잡는다",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795803&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
