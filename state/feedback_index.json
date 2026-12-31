@@ -97654,5 +97654,42 @@
     "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796278&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-31",
+    "dept": "해양수산부",
+    "entities": [
+      "황종우",
+      "제주"
+    ],
+    "item_id": "korea-kr-156796246",
+    "posted_at_iso": "2026-12-31T21:48:50.053705+00:00",
+    "priority": "하",
+    "reason": "장관의 현장 방문 동정 기사로 또래와 이어질 새로운 사실이 없다",
+    "slack_skipped": true,
+    "source": "정책브리핑(해양수산부)",
+    "title": "(동정) 황종우 해수부 장관, 제주 해안 기름유출사고 방제작업에 직접 나서",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796246&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-31",
+    "dept": "행정관리담당관",
+    "entities": [],
+    "item_id": "sen-notice-20261231091612378",
+    "posted_at_iso": "2026-12-31T21:48:50.053730+00:00",
+    "priority": "하",
+    "reason": "교육청 내부 공무원 정원 증원 조례로 학생의 권리·일상에 직접 변화가 없다",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "「서울특별시교육감 소속 지방공무원 정원 조례 일부개정조례」 공포",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261231091612378",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
