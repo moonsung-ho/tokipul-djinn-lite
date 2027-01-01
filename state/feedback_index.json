@@ -97691,5 +97691,82 @@
     "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261231091612378",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2027-01-01",
+    "dept": "산업통상부",
+    "entities": [
+      "산업통상부"
+    ],
+    "item_id": "korea-kr-156796295",
+    "posted_at_iso": "2027-01-01T02:28:43.256492+00:00",
+    "priority": "하",
+    "reason": "거시 경제지표로 또래의 일상이나 권리와 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(산업통상부)",
+    "title": "2026년 12월 및 연간 수출입 동향",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796295&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-31",
+    "dept": "경찰청",
+    "entities": [
+      "경찰청장",
+      "보신각"
+    ],
+    "item_id": "korea-kr-156796277",
+    "posted_at_iso": "2027-01-01T02:28:43.256514+00:00",
+    "priority": "하",
+    "reason": "동일한 보신각 타종행사 안전점검 보도로 청소년과의 직접 연관성이 낮다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(경찰청)",
+    "title": "경찰청장, 서울 보신각 '제야의 종' 타종행사 인파 안전관리 현장점검",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796277&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-31",
+    "dept": "행정안전부",
+    "entities": [
+      "보신각"
+    ],
+    "item_id": "korea-kr-156796282",
+    "posted_at_iso": "2027-01-01T02:28:43.256524+00:00",
+    "priority": "하",
+    "reason": "연말 행사 인파·한파 대비 현장점검으로 또래 일상 변화나 학교 연관성이 약하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(행정안전부)",
+    "title": "재난안전관리본부장, 보신각 타종행사 현장 점검...\"인파·한파 대비 만전\"",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796282&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2026-12-30",
+    "dept": "학생맞춤지원담당관",
+    "entities": [
+      "대안교육기관 등록ㆍ운영 등에 관한 고시"
+    ],
+    "item_id": "sen-notice-20261230165438088",
+    "posted_at_iso": "2027-01-01T02:28:43.256531+00:00",
+    "priority": "하",
+    "reason": "조직개편에 따른 위원 직위 변경과 서류 보완 등 행정 절차성 개정으로 학생 규칙 변화가 없다.",
+    "slack_skipped": true,
+    "source": "서울시교육청 공지사항",
+    "title": "서울특별시교육청 대안교육기관의 등록ㆍ운영 등에 관한 고시 일부 개정",
+    "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261230165438088",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
