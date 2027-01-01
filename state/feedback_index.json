@@ -97768,5 +97768,58 @@
     "url": "https://www.sen.go.kr/user/bbs/BD_selectBbs.do?q_bbsSn=1100&q_bbsDocNo=20261230165438088",
     "관심사": "하",
     "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2027-01-01",
+    "dept": "고용노동부",
+    "entities": [],
+    "item_id": "korea-kr-156796296",
+    "posted_at_iso": "2027-01-01T05:49:03.712490+00:00",
+    "priority": "하",
+    "reason": "장관 신년사로 또래와 직접 이어지는 내용이 없다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(고용노동부)",
+    "title": "20207년 고용노동부 장관 신년사",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796296&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2027-01-01",
+    "dept": "국방부",
+    "entities": [
+      "강신철"
+    ],
+    "item_id": "korea-kr-156796297",
+    "posted_at_iso": "2027-01-01T05:49:03.712514+00:00",
+    "priority": "하",
+    "reason": "장관의 연말 위문 방문 동정성 보도자료로 청소년과 무관하다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "강신철 국방부장관, 연말 사회복지시설 위문 방문",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796297&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
+  },
+  {
+    "also_from": [],
+    "collected": true,
+    "date": "2027-01-01",
+    "dept": "국방부",
+    "entities": [],
+    "item_id": "korea-kr-156796298",
+    "posted_at_iso": "2027-01-01T05:49:03.712520+00:00",
+    "priority": "하",
+    "reason": "군 지휘부의 국방 대비태세 점검 동정으로 청소년과 연결되지 않는다.",
+    "slack_skipped": true,
+    "source": "정책브리핑(국방부)",
+    "title": "국방부장관, 신년 KF-21 지휘비행으로 대비태세 점검",
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796298&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-01&endDate=2027-01-01&srchWord=&period=",
+    "관심사": "하",
+    "당사자성": "하"
   }
 ]
